@@ -1,0 +1,18 @@
+# Wivroo Migration Scripts - Dependencies
+
+# MongoDB driver
+pymongo>=4.6.0
+
+# Chargement .env (indexation.py — optionnel, fallback parser intégré)
+python-dotenv>=1.0.0
+
+# MinIO Python SDK (for object storage)
+minio>=7.2.0
+
+# Required by minio
+urllib3>=1.26.0
+certifi>=2023.0.0
+
+# Excel file support
+openpyxl>=3.1.0
+

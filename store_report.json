@@ -1,0 +1,43 @@
+{
+  "timestamp": "2026-02-20T19:43:20.893977",
+  "database": "wivroo-search",
+  "product_images": {
+    "summary": {
+      "total_products": 3,
+      "products_with_images": 3,
+      "products_without_images": 0,
+      "total_images": 6,
+      "images_accessible": 4,
+      "images_inaccessible": 2,
+      "products_with_all_images_ok": 2,
+      "products_with_some_images_failed": 0,
+      "products_with_all_images_failed": 1
+    },
+    "errors": [
+      {
+        "product_id": "699081b982ad98a7161d1838",
+        "product_name": "Samsung Galaxy S8",
+        "store_id": "69907b5682ad98a7161d179f",
+        "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/938b78ab-77e3-4d59-8533-a8ab26b11b15.jpeg",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "699081b982ad98a7161d1838",
+        "product_name": "Samsung Galaxy S8",
+        "store_id": "69907b5682ad98a7161d179f",
+        "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/028962d8-24bd-4939-8623-b3fefa0cf4ca.jpeg",
+        "error": "Erreur HTTP 404: Not Found"
+      }
+    ]
+  },
+  "user_logos": {
+    "summary": {
+      "total_users": 0,
+      "users_with_logo": 0,
+      "users_without_logo": 0,
+      "logos_accessible": 0,
+      "logos_inaccessible": 0
+    },
+    "errors": []
+  }
+}

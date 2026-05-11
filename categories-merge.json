@@ -1,0 +1,181 @@
+{
+  "description": "Mapping des catégories existantes (categories.json) vers 8 catégories fusionnées pour l'affichage / filtre.",
+  "merged_categories": [
+    {
+      "id": "merge-1",
+      "label": "📱 Électronique & High-Tech",
+      "name": "Electronics & High-Tech",
+      "name_fr": "Électronique & High-Tech",
+      "icon": "https://img.icons8.com/?size=100&id=AD0dbk8hlLi9&format=png&color=000000",
+      "source_category_ids": [
+        "68940c2108aa7009222a099a",
+        "68940c2208aa7009222a099c",
+        "68f95d3cf7e5ee9943306f0c",
+        "68940c2a08aa7009222a09b5",
+        "68940c2908aa7009222a09b3"
+      ],
+      "source_names": [
+        "Consumer Electronics",
+        "Electronic Components, Accessories & Telecommunications",
+        "Hi-Tech & Electronics",
+        "Electrical Equipment & Supplies",
+        "Testing Instrument & Equipment"
+      ]
+    },
+    {
+      "id": "merge-2",
+      "label": "💄 Beauté & Santé",
+      "name": "Beauty & Health",
+      "name_fr": "Beauté & Santé",
+      "icon": "https://img.icons8.com/?size=100&id=QVobCUiSKNwK&format=png&color=000000",
+      "source_category_ids": [
+        "68940c2008aa7009222a0997",
+        "68940c2508aa7009222a09a8",
+        "68940c2d08aa7009222a09bf",
+        "68940c2408aa7009222a09a5"
+      ],
+      "source_names": [
+        "Beauty & Personal Care",
+        "Personal Care & Household Cleaning",
+        "Health Care",
+        "Medical Devices & Supplies"
+      ]
+    },
+    {
+      "id": "merge-3",
+      "label": "👗 Mode & Accessoires",
+      "name": "Fashion & Accessories",
+      "name_fr": "Mode & Accessoires",
+      "icon": "https://img.icons8.com/?size=100&id=SPv5fdc96TM0&format=png&color=000000",
+      "source_category_ids": [
+        "68940c2008aa7009222a0996",
+        "68940c2708aa7009222a09ad",
+        "68940c2408aa7009222a09a3",
+        "68940c2408aa7009222a09a4",
+        "68940c2208aa7009222a099d"
+      ],
+      "source_names": [
+        "Apparel & Accessories",
+        "Shoes & Accessories",
+        "Jewelry, Eyewear, Watches & Accessories",
+        "Luggage, Bags & Cases",
+        "Fabric & Textile Raw Material"
+      ]
+    },
+    {
+      "id": "merge-4",
+      "label": "🏠 Maison & Jardin",
+      "name": "Home & Garden",
+      "name_fr": "Maison & Jardin",
+      "icon": "https://img.icons8.com/?size=100&id=H27ORmhf4qBu&format=png&color=000000",
+      "source_category_ids": [
+        "68940c2308aa7009222a09a0",
+        "68940c2308aa7009222a09a1",
+        "68940c2208aa7009222a099e",
+        "68940c2908aa7009222a09b2",
+        "68940c2808aa7009222a09af"
+      ],
+      "source_names": [
+        "Home Appliances",
+        "Home & Garden",
+        "Furniture",
+        "Lights & Lighting",
+        "Tools & Hardware"
+      ]
+    },
+    {
+      "id": "merge-5",
+      "label": "🏭 Industrie & BTP",
+      "name": "Industry & Construction",
+      "name_fr": "Industrie & BTP",
+      "icon": "https://img.icons8.com/?size=100&id=p6xayNYw5JWt&format=png&color=000000",
+      "source_category_ids": [
+        "68940c2108aa7009222a099b",
+        "68940c2308aa7009222a09a2",
+        "68940c2a08aa7009222a09b4",
+        "68940c2a08aa7009222a09b6",
+        "68940c2a08aa7009222a09b7",
+        "68940c2b08aa7009222a09b9",
+        "68940c2c08aa7009222a09bb",
+        "68940c2608aa7009222a09aa",
+        "68940c2c08aa7009222a09bc",
+        "68940c2508aa7009222a09a7"
+      ],
+      "source_names": [
+        "Construction & Real Estate",
+        "Industrial Machinery",
+        "Commercial Equipment & Machinery",
+        "Construction & Building Machinery",
+        "Material Handling",
+        "Power Transmission",
+        "Metals & Alloys",
+        "Raw Materials",
+        "Fabrication Services",
+        "Packaging & Printing"
+      ]
+    },
+    {
+      "id": "merge-6",
+      "label": "🛒 Cadeaux, Enfants & Loisirs",
+      "name": "Gifts, Kids & Leisure",
+      "name_fr": "Cadeaux, Enfants & Loisirs",
+      "icon": "https://img.icons8.com/?size=100&id=xgAR7oX1YRnz&format=png&color=000000",
+      "source_category_ids": [
+        "68940c2208aa7009222a099f",
+        "68940c2508aa7009222a09a6",
+        "68940c2808aa7009222a09ae",
+        "68940c2508aa7009222a09a9",
+        "68940c2c08aa7009222a09ba"
+      ],
+      "source_names": [
+        "Gifts & Crafts",
+        "Mother, Kids & Toys",
+        "Sports & Entertainment",
+        "Pet Supplies",
+        "School & Office Supplies"
+      ]
+    },
+    {
+      "id": "merge-7",
+      "label": "🚗 Véhicules & Transport",
+      "name": "Vehicles & Transportation",
+      "name_fr": "Véhicules & Transport",
+       "icon": "https://img.icons8.com/?size=100&id=KXKIFxpA3E9g&format=png&color=000000",
+      "source_category_ids": [
+        "68940c2908aa7009222a09b1",
+        "68940c2808aa7009222a09b0"
+      ],
+      "source_names": [
+        "Vehicles & Transportation",
+        "Vehicle Parts & Accessories"
+      ]
+    },
+    {
+      "id": "merge-8",
+      "label": "🌿 Agriculture & Énergie",
+      "name": "Agriculture & Energy",
+      "name_fr": "Agriculture & Énergie",
+      "icon": "https://img.icons8.com/?size=100&id=0x6ltLTGcxdf&format=png&color=000000",
+      "source_category_ids": [
+        "68940c1f08aa7009222a0995",
+        "68940c2d08aa7009222a09be",
+        "68940c2108aa7009222a0999",
+        "68940c2608aa7009222a09ab",
+        "68940c2d08aa7009222a09bd",
+        "68940c2b08aa7009222a09b8",
+        "68940c2608aa7009222a09ac",
+        "68940c2008aa7009222a0998"
+      ],
+      "source_names": [
+        "Agriculture",
+        "Food & Beverage",
+        "Chemicals",
+        "Renewable Energy",
+        "Environment",
+        "Safety",
+        "Security",
+        "Business Services"
+      ]
+    }
+  ]
+}

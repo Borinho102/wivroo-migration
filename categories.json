@@ -1,0 +1,445 @@
+[
+  {
+    "_id": "68940c1f08aa7009222a0995",
+    "name": "Agriculture",
+    "is_active": true,
+    "product_count": 0,
+    "createdAt": "2025-07-31T14:34:40.393000",
+    "updatedAt": "2025-07-31T14:34:40.393000",
+    "name_fr": "Agriculture",
+    "icon": "https://img.icons8.com/?size=100&id=0x6ltLTGcxdf&format=png&color=000000"
+  },
+  {
+    "_id": "68940c2008aa7009222a0996",
+    "name": "Apparel & Accessories",
+    "is_active": true,
+    "product_count": 144,
+    "createdAt": "2025-07-31T14:34:40.394000",
+    "updatedAt": "2026-01-30T16:48:44.529000",
+    "name_fr": "Vêtements et Accessoires",
+    "icon": "https://img.icons8.com/?size=100&id=QVobCUiSKNwK&format=png&color=000000"
+  },
+  {
+    "_id": "68940c2008aa7009222a0997",
+    "name": "Beauty & Personal Care",
+    "is_active": true,
+    "product_count": 312,
+    "createdAt": "2025-07-31T14:34:40.394000",
+    "updatedAt": "2026-02-18T08:45:52.791000",
+    "name_fr": "Beauté et Soins Personnels",
+    "icon": "https://img.icons8.com/?size=100&id=SPv5fdc96TM0&format=png&color=000000"
+  },
+  {
+    "_id": "68940c2008aa7009222a0998",
+    "name": "Business Services",
+    "is_active": true,
+    "product_count": 2,
+    "createdAt": "2025-07-31T14:34:40.394000",
+    "updatedAt": "2025-08-04T13:47:07.187000",
+    "name_fr": "Services aux Entreprises",
+    "icon": "https://img.icons8.com/?size=100&id=QbIcwOBghArh&format=png&color=000000"
+  },
+  {
+    "_id": "68940c2108aa7009222a0999",
+    "name": "Chemicals",
+    "is_active": true,
+    "product_count": 0,
+    "createdAt": "2025-07-31T14:34:40.394000",
+    "updatedAt": "2025-07-31T14:34:40.394000",
+    "name_fr": "Produits Chimiques",
+    "icon": "https://img.icons8.com/?size=100&id=UdODF0EbEMMy&format=png&color=000000"
+  },
+  {
+    "_id": "68940c2108aa7009222a099a",
+    "name": "Consumer Electronics",
+    "is_active": true,
+    "product_count": 438,
+    "createdAt": "2025-07-31T14:34:40.394000",
+    "updatedAt": "2026-02-20T11:56:25.495000",
+    "name_fr": "Électronique Grand Public",
+    "icon": "https://img.icons8.com/?size=100&id=AD0dbk8hlLi9&format=png&color=000000",
+    "parent": "68f95d3cf7e5ee9943306f0c"
+  },
+  {
+    "_id": "68940c2108aa7009222a099b",
+    "name": "Construction & Real Estate",
+    "is_active": true,
+    "product_count": 0,
+    "createdAt": "2025-07-31T14:34:40.394000",
+    "updatedAt": "2025-07-31T14:34:40.394000",
+    "name_fr": "Construction et Immobilier",
+    "icon": "https://img.icons8.com/?size=100&id=yFi4egqICrpB&format=png&color=000000"
+  },
+  {
+    "_id": "68940c2208aa7009222a099c",
+    "name": "Electronic Components, Accessories & Telecommunications",
+    "is_active": true,
+    "product_count": 184,
+    "createdAt": "2025-07-31T14:34:40.394000",
+    "updatedAt": "2026-02-27T10:33:23.249000",
+    "name_fr": "Composants Électroniques, Accessoires et Télécommunications",
+    "icon": "https://img.icons8.com/?size=100&id=waj9ZJ0ANYA7&format=png&color=000000"
+  },
+  {
+    "_id": "68940c2208aa7009222a099d",
+    "name": "Fabric & Textile Raw Material",
+    "is_active": true,
+    "product_count": 4,
+    "createdAt": "2025-07-31T14:34:40.394000",
+    "updatedAt": "2026-01-14T13:13:46.065000",
+    "name_fr": "Tissus et Matières Premières Textiles",
+    "icon": "https://img.icons8.com/?size=100&id=z4no5LV2MM9H&format=png&color=000000"
+  },
+  {
+    "_id": "68940c2208aa7009222a099e",
+    "name": "Furniture",
+    "is_active": true,
+    "product_count": 0,
+    "createdAt": "2025-07-31T14:34:40.394000",
+    "updatedAt": "2025-07-31T14:34:40.394000",
+    "name_fr": "Mobilier",
+    "icon": "https://img.icons8.com/?size=100&id=ccMS3StKBLcA&format=png&color=000000"
+  },
+  {
+    "_id": "68940c2208aa7009222a099f",
+    "name": "Gifts & Crafts",
+    "is_active": true,
+    "product_count": 0,
+    "createdAt": "2025-07-31T14:34:40.394000",
+    "updatedAt": "2025-07-31T14:34:40.394000",
+    "name_fr": "Cadeaux et Artisanat",
+    "icon": "https://img.icons8.com/?size=100&id=73gMnTMcsRKZ&format=png&color=000000"
+  },
+  {
+    "_id": "68940c2308aa7009222a09a0",
+    "name": "Home Appliances",
+    "is_active": true,
+    "product_count": 42,
+    "createdAt": "2025-07-31T14:34:40.394000",
+    "updatedAt": "2026-02-02T13:55:41.505000",
+    "name_fr": "Électroménager",
+    "icon": "https://img.icons8.com/?size=100&id=oRvdrr4aVIYw&format=png&color=000000"
+  },
+  {
+    "_id": "68940c2308aa7009222a09a1",
+    "name": "Home & Garden",
+    "is_active": true,
+    "product_count": 2,
+    "createdAt": "2025-07-31T14:34:40.394000",
+    "updatedAt": "2026-01-30T16:04:39.349000",
+    "name_fr": "Maison et Jardin",
+    "icon": "https://img.icons8.com/?size=100&id=H27ORmhf4qBu&format=png&color=000000"
+  },
+  {
+    "_id": "68940c2308aa7009222a09a2",
+    "name": "Industrial Machinery",
+    "is_active": true,
+    "product_count": 0,
+    "createdAt": "2025-07-31T14:34:40.394000",
+    "updatedAt": "2025-07-31T14:34:40.394000",
+    "name_fr": "Machines Industrielles",
+    "icon": "https://img.icons8.com/?size=100&id=J0G0sdvhY4kM&format=png&color=000000"
+  },
+  {
+    "_id": "68940c2408aa7009222a09a3",
+    "name": "Jewelry, Eyewear, Watches & Accessories",
+    "is_active": true,
+    "product_count": 78,
+    "createdAt": "2025-07-31T14:34:40.394000",
+    "updatedAt": "2026-01-30T16:36:28.025000",
+    "name_fr": "Bijoux, Lunettes, Montres et Accessoires",
+    "icon": "https://img.icons8.com/?size=100&id=eNKYFpCGZ8vi&format=png&color=000000"
+  },
+  {
+    "_id": "68940c2408aa7009222a09a4",
+    "name": "Luggage, Bags & Cases",
+    "is_active": true,
+    "product_count": 0,
+    "createdAt": "2025-07-31T14:34:40.394000",
+    "updatedAt": "2025-07-31T14:34:40.394000",
+    "name_fr": "Bagages, Sacs et Étuis",
+    "icon": "https://img.icons8.com/?size=100&id=5i9qZuhkTieo&format=png&color=000000"
+  },
+  {
+    "_id": "68940c2408aa7009222a09a5",
+    "name": "Medical Devices & Supplies",
+    "is_active": true,
+    "product_count": 0,
+    "createdAt": "2025-07-31T14:34:40.394000",
+    "updatedAt": "2025-07-31T14:34:40.394000",
+    "name_fr": "Dispositifs et Fournitures Médicales",
+    "icon": "https://img.icons8.com/?size=100&id=dfXdNmnTR3uH&format=png&color=000000"
+  },
+  {
+    "_id": "68940c2508aa7009222a09a6",
+    "name": "Mother, Kids & Toys",
+    "is_active": true,
+    "product_count": 58,
+    "createdAt": "2025-07-31T14:34:40.394000",
+    "updatedAt": "2026-02-04T09:55:34.553000",
+    "name_fr": "Mère, Enfants et Jouets",
+    "icon": "https://img.icons8.com/?size=100&id=xgAR7oX1YRnz&format=png&color=000000"
+  },
+  {
+    "_id": "68940c2508aa7009222a09a7",
+    "name": "Packaging & Printing",
+    "is_active": true,
+    "product_count": 0,
+    "createdAt": "2025-07-31T14:34:40.394000",
+    "updatedAt": "2025-07-31T14:34:40.394000",
+    "name_fr": "Emballage et Impression",
+    "icon": "https://img.icons8.com/?size=100&id=n9P6681cdRgv&format=png&color=000000"
+  },
+  {
+    "_id": "68940c2508aa7009222a09a8",
+    "name": "Personal Care & Household Cleaning",
+    "is_active": true,
+    "product_count": 0,
+    "createdAt": "2025-07-31T14:34:40.394000",
+    "updatedAt": "2025-07-31T14:34:40.394000",
+    "name_fr": "Soins Personnels et Nettoyage Ménager",
+    "icon": "https://img.icons8.com/?size=100&id=Xnx8cxDef16O&format=png&color=000000"
+  },
+  {
+    "_id": "68940c2508aa7009222a09a9",
+    "name": "Pet Supplies",
+    "is_active": true,
+    "product_count": 0,
+    "createdAt": "2025-07-31T14:34:40.394000",
+    "updatedAt": "2025-07-31T14:34:40.394000",
+    "name_fr": "Fournitures pour Animaux",
+    "icon": "https://img.icons8.com/?size=100&id=SDOwtRV0aMrE&format=png&color=000000"
+  },
+  {
+    "_id": "68940c2608aa7009222a09aa",
+    "name": "Raw Materials",
+    "is_active": true,
+    "product_count": 0,
+    "createdAt": "2025-07-31T14:34:40.394000",
+    "updatedAt": "2025-07-31T14:34:40.394000",
+    "name_fr": "Matières Premières",
+    "icon": "https://img.icons8.com/?size=100&id=40Yryu1oUbDz&format=png&color=000000"
+  },
+  {
+    "_id": "68940c2608aa7009222a09ab",
+    "name": "Renewable Energy",
+    "is_active": true,
+    "product_count": 0,
+    "createdAt": "2025-07-31T14:34:40.394000",
+    "updatedAt": "2025-07-31T14:34:40.394000",
+    "name_fr": "Énergies Renouvelables",
+    "icon": "https://img.icons8.com/?size=100&id=0ZNXJnXqu3Lh&format=png&color=000000"
+  },
+  {
+    "_id": "68940c2608aa7009222a09ac",
+    "name": "Security",
+    "is_active": true,
+    "product_count": 0,
+    "createdAt": "2025-07-31T14:34:40.394000",
+    "updatedAt": "2025-07-31T14:34:40.394000",
+    "name_fr": "Sécurité",
+    "icon": "https://img.icons8.com/?size=100&id=G6qlKcs9gihV&format=png&color=000000"
+  },
+  {
+    "_id": "68940c2708aa7009222a09ad",
+    "name": "Shoes & Accessories",
+    "is_active": true,
+    "product_count": 0,
+    "createdAt": "2025-07-31T14:34:40.394000",
+    "updatedAt": "2025-07-31T14:34:40.394000",
+    "name_fr": "Chaussures et Accessoires",
+    "icon": "https://img.icons8.com/?size=100&id=NiRwqpSgd8Wg&format=png&color=000000"
+  },
+  {
+    "_id": "68940c2808aa7009222a09ae",
+    "name": "Sports & Entertainment",
+    "is_active": true,
+    "product_count": 0,
+    "createdAt": "2025-07-31T14:34:40.394000",
+    "updatedAt": "2025-07-31T14:34:40.394000",
+    "name_fr": "Sports et Divertissement",
+    "icon": "https://img.icons8.com/?size=100&id=O3MT7eStlDUr&format=png&color=000000"
+  },
+  {
+    "_id": "68940c2808aa7009222a09af",
+    "name": "Tools & Hardware",
+    "is_active": true,
+    "product_count": 0,
+    "createdAt": "2025-07-31T14:34:40.394000",
+    "updatedAt": "2025-07-31T14:34:40.394000",
+    "name_fr": "Outils et Quincaillerie",
+    "icon": "https://img.icons8.com/?size=100&id=Vh44ppGKSLoR&format=png&color=000000"
+  },
+  {
+    "_id": "68940c2808aa7009222a09b0",
+    "name": "Vehicle Parts & Accessories",
+    "is_active": true,
+    "product_count": 0,
+    "createdAt": "2025-07-31T14:34:40.394000",
+    "updatedAt": "2025-07-31T14:34:40.394000",
+    "name_fr": "Pièces et Accessoires de Véhicules",
+    "icon": "https://img.icons8.com/?size=100&id=0xaDxFTH8Rzs&format=png&color=000000"
+  },
+  {
+    "_id": "68940c2908aa7009222a09b1",
+    "name": "Vehicles & Transportation",
+    "is_active": true,
+    "product_count": 0,
+    "createdAt": "2025-07-31T14:34:40.394000",
+    "updatedAt": "2025-07-31T14:34:40.394000",
+    "name_fr": "Véhicules et Transport",
+    "icon": "https://img.icons8.com/?size=100&id=KXKIFxpA3E9g&format=png&color=000000"
+  },
+  {
+    "_id": "68940c2908aa7009222a09b2",
+    "name": "Lights & Lighting",
+    "is_active": true,
+    "product_count": 0,
+    "createdAt": "2025-07-31T14:34:40.394000",
+    "updatedAt": "2025-07-31T14:34:40.394000",
+    "name_fr": "Éclairage",
+    "icon": "https://img.icons8.com/?size=100&id=mCBPIkxgsJIQ&format=png&color=000000"
+  },
+  {
+    "_id": "68940c2908aa7009222a09b3",
+    "name": "Testing Instrument & Equipment",
+    "is_active": true,
+    "product_count": 0,
+    "createdAt": "2025-07-31T14:34:40.394000",
+    "updatedAt": "2025-07-31T14:34:40.394000",
+    "name_fr": "Instruments et Équipements de Test",
+    "icon": "https://img.icons8.com/?size=100&id=Y48BRp7KEixD&format=png&color=000000"
+  },
+  {
+    "_id": "68940c2a08aa7009222a09b4",
+    "name": "Commercial Equipment & Machinery",
+    "is_active": true,
+    "product_count": 0,
+    "createdAt": "2025-07-31T14:34:40.394000",
+    "updatedAt": "2025-07-31T14:34:40.394000",
+    "name_fr": "Équipements et Machines Commerciales",
+    "icon": "https://img.icons8.com/?size=100&id=c3hK1CDULurR&format=png&color=000000"
+  },
+  {
+    "_id": "68940c2a08aa7009222a09b5",
+    "name": "Electrical Equipment & Supplies",
+    "is_active": true,
+    "product_count": 0,
+    "createdAt": "2025-07-31T14:34:40.394000",
+    "updatedAt": "2025-07-31T14:34:40.394000",
+    "name_fr": "Équipements et Fournitures Électriques",
+    "icon": "https://img.icons8.com/?size=100&id=GfezRmgY66Pl&format=png&color=000000"
+  },
+  {
+    "_id": "68940c2a08aa7009222a09b6",
+    "name": "Construction & Building Machinery",
+    "is_active": true,
+    "product_count": 0,
+    "createdAt": "2025-07-31T14:34:40.394000",
+    "updatedAt": "2025-07-31T14:34:40.394000",
+    "name_fr": "Machines de Construction et de Bâtiment",
+    "icon": "https://img.icons8.com/?size=100&id=p6xayNYw5JWt&format=png&color=000000"
+  },
+  {
+    "_id": "68940c2a08aa7009222a09b7",
+    "name": "Material Handling",
+    "is_active": true,
+    "product_count": 0,
+    "createdAt": "2025-07-31T14:34:40.394000",
+    "updatedAt": "2025-07-31T14:34:40.394000",
+    "name_fr": "Manutention de Matériaux",
+    "icon": "https://img.icons8.com/?size=100&id=Q7huVcmccTK7&format=png&color=000000"
+  },
+  {
+    "_id": "68940c2b08aa7009222a09b8",
+    "name": "Safety",
+    "is_active": true,
+    "product_count": 0,
+    "createdAt": "2025-07-31T14:34:40.394000",
+    "updatedAt": "2025-07-31T14:34:40.394000",
+    "name_fr": "Sécurité",
+    "icon": "https://img.icons8.com/?size=100&id=FbRY9JkBrjiX&format=png&color=000000"
+  },
+  {
+    "_id": "68940c2b08aa7009222a09b9",
+    "name": "Power Transmission",
+    "is_active": true,
+    "product_count": 0,
+    "createdAt": "2025-07-31T14:34:40.394000",
+    "updatedAt": "2025-07-31T14:34:40.394000",
+    "name_fr": "Transmission de Puissance",
+    "icon": "https://img.icons8.com/?size=100&id=3sGOUDo9nJ4k&format=png&color=000000"
+  },
+  {
+    "_id": "68940c2c08aa7009222a09ba",
+    "name": "School & Office Supplies",
+    "is_active": true,
+    "product_count": 0,
+    "createdAt": "2025-07-31T14:34:40.394000",
+    "updatedAt": "2025-07-31T14:34:40.394000",
+    "name_fr": "Fournitures Scolaires et de Bureau",
+    "icon": "https://img.icons8.com/?size=100&id=4gosYaTTcFU8&format=png&color=000000"
+  },
+  {
+    "_id": "68940c2c08aa7009222a09bb",
+    "name": "Metals & Alloys",
+    "is_active": true,
+    "product_count": 0,
+    "createdAt": "2025-07-31T14:34:40.394000",
+    "updatedAt": "2025-07-31T14:34:40.394000",
+    "name_fr": "Métaux et Alliages",
+    "icon": "https://img.icons8.com/?size=100&id=M6vUIN7GrMDY&format=png&color=000000"
+  },
+  {
+    "_id": "68940c2c08aa7009222a09bc",
+    "name": "Fabrication Services",
+    "is_active": true,
+    "product_count": 0,
+    "createdAt": "2025-07-31T14:34:40.394000",
+    "updatedAt": "2025-10-31T16:22:01.506000",
+    "name_fr": "Services de Fabrication",
+    "icon": "https://img.icons8.com/?size=100&id=WzZJ4cit1xOc&format=png&color=000000",
+    "parent": "68940c2d08aa7009222a09bd"
+  },
+  {
+    "_id": "68940c2d08aa7009222a09bd",
+    "name": "Environment",
+    "is_active": true,
+    "product_count": 0,
+    "createdAt": "2025-07-31T14:34:40.394000",
+    "updatedAt": "2025-07-31T14:34:40.394000",
+    "name_fr": "Environnement",
+    "icon": "https://img.icons8.com/?size=100&id=W8JdwFJVOjMF&format=png&color=000000"
+  },
+  {
+    "_id": "68940c2d08aa7009222a09be",
+    "name": "Food & Beverage",
+    "is_active": true,
+    "product_count": 0,
+    "createdAt": "2025-07-31T14:34:40.394000",
+    "updatedAt": "2025-10-31T16:19:15.539000",
+    "name_fr": "Alimentation et Boissons",
+    "icon": "https://img.icons8.com/?size=100&id=woYHrOwbingr&format=png&color=000000",
+    "parent": "68940c2d08aa7009222a09bd"
+  },
+  {
+    "_id": "68940c2d08aa7009222a09bf",
+    "name": "Health Care",
+    "is_active": true,
+    "product_count": 0,
+    "createdAt": "2025-07-31T14:34:40.394000",
+    "updatedAt": "2025-07-31T14:34:40.394000",
+    "name_fr": "Soins de Santé",
+    "icon": "https://img.icons8.com/?size=100&id=bzZ1vLaK5u1A&format=png&color=000000"
+  },
+  {
+    "_id": "68f95d3cf7e5ee9943306f0c",
+    "name": "Hi-Tech & Electronics",
+    "is_active": true,
+    "product_count": 0,
+    "createdAt": "2025-07-31T14:34:40.393000",
+    "updatedAt": "2025-07-31T14:34:40.393000",
+    "name_fr": "Hi-Tech & Electroniques",
+    "icon": "https://img.icons8.com/?size=100&id=0x6ltLTGcxdf&format=png&color=000000"
+  }
+]

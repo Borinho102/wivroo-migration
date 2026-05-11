@@ -1,0 +1,14 @@
+{
+  "timestamp": "20251216_235653",
+  "cdn_domain": "cdn.wivroo.com",
+  "statistics": {
+    "total_products": 254,
+    "products_updated": 254,
+    "images_replaced": 456,
+    "videos_replaced": 0,
+    "errors": 0
+  },
+  "ip_addresses_replaced": [
+    "147.182.247.191"
+  ]
+}

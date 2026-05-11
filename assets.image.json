@@ -1,0 +1,3956 @@
+{
+  "timestamp": "2026-02-20T16:09:41.686524",
+  "database": "wivroo-search",
+  "product_images": {
+    "summary": {
+      "total_products": 597,
+      "products_with_images": 597,
+      "products_without_images": 0,
+      "total_images": 1140,
+      "images_accessible": 881,
+      "images_inaccessible": 259,
+      "products_with_all_images_ok": 465,
+      "products_with_some_images_failed": 28,
+      "products_with_all_images_failed": 104
+    },
+    "errors": [
+      {
+        "product_id": "68f2205f911727cf9d8415aa",
+        "product_name": "iPhone 17 Pro - 512 Go",
+        "store_id": "68d14a1ab72870679c95979a",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/68d14a1ab72870679c95979a/products/68f2205f911727cf9d8415aa/images/84687a6d-fd31-4b08-86aa-737f07e15264.jpg",
+        "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+      },
+      {
+        "product_id": "68f2211d911727cf9d8415c4",
+        "product_name": "iPhone 17 Pro - 256 Go",
+        "store_id": "68d14a1ab72870679c95979a",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/68d14a1ab72870679c95979a/products/68f2211d911727cf9d8415c4/images/b47c572b-1df4-48d5-aeb9-63fc720e6266.jpg",
+        "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+      },
+      {
+        "product_id": "68f5f034d6e436b616c8f75d",
+        "product_name": "iPhone 15 Pro Max- 256 Go",
+        "store_id": "68d14a1ab72870679c95979a",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/68d14a1ab72870679c95979a/products/68f5f034d6e436b616c8f75d/images/135ea5b3-8614-4133-8a4d-431175b875a3.jpg",
+        "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+      },
+      {
+        "product_id": "68f897753360cee9b6ae7466",
+        "product_name": "iPhone 13 Pro Max 128GB",
+        "store_id": "68d14a1ab72870679c95979a",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/68d14a1ab72870679c95979a/products/68f897753360cee9b6ae7466/images/6f9ff790-1931-4ec7-bda9-a4f1e1af0f27.png",
+        "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+      },
+      {
+        "product_id": "68f897753360cee9b6ae7466",
+        "product_name": "iPhone 13 Pro Max 128GB",
+        "store_id": "68d14a1ab72870679c95979a",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/68d14a1ab72870679c95979a/products/68f897753360cee9b6ae7466/images/c467ae37-7dc4-4409-80b1-8a978849a29a.jpg",
+        "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+      },
+      {
+        "product_id": "68f8e9c53360cee9b6ae7793",
+        "product_name": "Kojic Skin lightening",
+        "store_id": "68dfdcd038ad4e280e8bb5d5",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/68dfdcd038ad4e280e8bb5d5/products/68f8e9c53360cee9b6ae7793/images/e93e8517-293f-4ca3-92f3-6a5de6c33d8f.jpeg",
+        "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+      },
+      {
+        "product_id": "68f9042c3360cee9b6ae78d1",
+        "product_name": "Gel de douche",
+        "store_id": "68dfdcd038ad4e280e8bb5d5",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/68dfdcd038ad4e280e8bb5d5/products/68f9042c3360cee9b6ae78d1/images/fc94ea85-1787-4ac4-9b4b-fa6f82d44529.jpeg",
+        "error": "Erreur: The read operation timed out"
+      },
+      {
+        "product_id": "691b12026a0538d67f434286",
+        "product_name": "La Beninoise Anti Quintaux 30ml",
+        "store_id": "68dfdcd038ad4e280e8bb5d5",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/68dfdcd038ad4e280e8bb5d5/products/691b12026a0538d67f434286/images/4193db22-3846-4e39-878a-fe45a9af1eec.jpg",
+        "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+      },
+      {
+        "product_id": "691b1a9f6a0538d67f4342a1",
+        "product_name": "SANTARDE Crème Extre Lightening",
+        "store_id": "68dfdcd038ad4e280e8bb5d5",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/68dfdcd038ad4e280e8bb5d5/products/691b1a9f6a0538d67f4342a1/images/098c8abe-1c8b-4458-9bbe-c28c4e47b14c.jpg",
+        "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+      },
+      {
+        "product_id": "691f01cb6a0538d67f4345ef",
+        "product_name": "Montre En Plaqué Or CASIO",
+        "store_id": "68dfdcd038ad4e280e8bb5d5",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/68dfdcd038ad4e280e8bb5d5/products/691f01cb6a0538d67f4345ef/images/856da3a1-f4e8-4e2d-bd24-6b69bd382a2b.jpg",
+        "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+      },
+      {
+        "product_id": "691f03136a0538d67f4345f8",
+        "product_name": "Dr Minow hip up oil serum 250ml",
+        "store_id": "68dfdcd038ad4e280e8bb5d5",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/68dfdcd038ad4e280e8bb5d5/products/691f03136a0538d67f4345f8/images/c7dad3e6-fb76-43e1-9d3b-b6cbb5e9217c.jpg",
+        "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+      },
+      {
+        "product_id": "691b2b796a0538d67f4342bc",
+        "product_name": "Crème Piment Doux",
+        "store_id": "68dfdcd038ad4e280e8bb5d5",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/68dfdcd038ad4e280e8bb5d5/products/691b2b796a0538d67f4342bc/images/f8a54290-bda5-4fde-a7d3-e48418d8a982.jpg",
+        "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+      },
+      {
+        "product_id": "69538ccc471e178559aad7ec",
+        "product_name": "SAMSUNG CRYSTAL UHD 4k",
+        "store_id": "6952a5e6cd500140af2d865d",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/6952a5e6cd500140af2d865d/products/69538ccc471e178559aad7ec/images/60ee873d-2e85-4a8c-baab-749cd1cb904a.jpeg",
+        "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+      },
+      {
+        "product_id": "68f210ded6e436b616c8e952",
+        "product_name": "Phone 17 Pro Max - 2 To",
+        "store_id": "68d14a1ab72870679c95979a",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/68d14a1ab72870679c95979a/products/68f210ded6e436b616c8e952/images/c11441a7-075c-4ad8-b2ad-84df92b17210.jpg",
+        "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+      },
+      {
+        "product_id": "68f21e64911727cf9d84157f",
+        "product_name": "iPhone 17 Pro Max - 1 To",
+        "store_id": "68d14a1ab72870679c95979a",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/68d14a1ab72870679c95979a/products/68f21e64911727cf9d84157f/images/9661fc77-a665-4a21-9edb-4ce9e7bc74c5.jpg",
+        "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+      },
+      {
+        "product_id": "68f23fdc911727cf9d8417a2",
+        "product_name": "iPhone 16 Pro",
+        "store_id": "68d14a1ab72870679c95979a",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/68d14a1ab72870679c95979a/products/68f23fdc911727cf9d8417a2/images/1f6734ce-d9a0-48a4-823d-26068d090be0.jpg",
+        "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+      },
+      {
+        "product_id": "68f228ef911727cf9d8416f4",
+        "product_name": "iPhone 16",
+        "store_id": "68d14a1ab72870679c95979a",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/68d14a1ab72870679c95979a/products/68f228ef911727cf9d8416f4/images/d54d9787-6ebd-4dc6-81f3-02dd712f7e19.jpg",
+        "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+      },
+      {
+        "product_id": "68f23f04911727cf9d841792",
+        "product_name": "iPhone 16 Pro",
+        "store_id": "68d14a1ab72870679c95979a",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/68d14a1ab72870679c95979a/products/68f23f04911727cf9d841792/images/e01121c8-0be7-4838-8755-67dbfd3b9724.jpg",
+        "error": "Erreur: The read operation timed out"
+      },
+      {
+        "product_id": "68f899293360cee9b6ae7488",
+        "product_name": "iPhone 13 128 Go",
+        "store_id": "68d14a1ab72870679c95979a",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/68d14a1ab72870679c95979a/products/68f899293360cee9b6ae7488/images/f434cee9-e754-45bd-9ca4-65bb08803503.jpg",
+        "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+      },
+      {
+        "product_id": "695bd85acd500140af2d8bf8",
+        "product_name": "IPAD 11th (generation)",
+        "store_id": "6952a5e6cd500140af2d865d",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/6952a5e6cd500140af2d865d/products/695bd85acd500140af2d8bf8/images/c1ee3708-83c8-44ad-a339-08b49922f322.jpeg",
+        "error": "Erreur: The read operation timed out"
+      },
+      {
+        "product_id": "68f796b2fb64f54d78c69a02",
+        "product_name": "iPhone 11 Pro 64GB",
+        "store_id": "68d14a1ab72870679c95979a",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/68d14a1ab72870679c95979a/products/68f796b2fb64f54d78c69a02/images/4d91ed63-3afb-4adb-8d64-d2e1eaf691ca.webp",
+        "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+      },
+      {
+        "product_id": "693c1af34fa70759336c1891",
+        "product_name": "Moulinex",
+        "store_id": "6920677049c745765f8d062c",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/6920677049c745765f8d062c/products/693c1af34fa70759336c1891/images/a582e291-fd4e-4076-931d-65ccda8a07f2.jpeg",
+        "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+      },
+      {
+        "product_id": "693c1f62d952c22c4d4bd71a",
+        "product_name": "Téléviseur",
+        "store_id": "6920677049c745765f8d062c",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/6920677049c745765f8d062c/products/693c1f62d952c22c4d4bd71a/images/177de2a2-37c2-42cc-a7b8-a4062ad58c0f.jpeg",
+        "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+      },
+      {
+        "product_id": "693c2265d952c22c4d4bd753",
+        "product_name": "Congelateur",
+        "store_id": "6920677049c745765f8d062c",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/6920677049c745765f8d062c/products/693c2265d952c22c4d4bd753/images/1621f9fc-1365-4d08-bae1-9c446dea4884.jpeg",
+        "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+      },
+      {
+        "product_id": "693c2265d952c22c4d4bd753",
+        "product_name": "Congelateur",
+        "store_id": "6920677049c745765f8d062c",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/6920677049c745765f8d062c/products/693c2265d952c22c4d4bd753/images/64bb99c2-64a2-46a3-99a5-be84f62ba06a.jpeg",
+        "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+      },
+      {
+        "product_id": "698d9907c845344da5cecac1",
+        "product_name": "iPhone 12",
+        "store_id": "698d8513c845344da5ceca60",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/7cb42f2a-2215-430b-aab4-d36dd8c83b48.jpeg",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "698f1da977089f5926e21a30",
+        "product_name": "Combinaison miroir-tiroir",
+        "store_id": "698ee329e165cc88a82dc81c",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/4fa604ed-fbb9-4dcb-9506-abd9ad63e6d4.jpeg",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "698f1da977089f5926e21a30",
+        "product_name": "Combinaison miroir-tiroir",
+        "store_id": "698ee329e165cc88a82dc81c",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/f7fd24a7-b34a-4c9a-83c7-d41cad8fabf9.jpeg",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "699315beec306dc2d20939ca",
+        "product_name": "Spark 40",
+        "store_id": "6990780ff9cd0a57ae7ea0e4",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/e3355b16-6648-4c5c-ab4c-4f6142ad3f86.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "699315beec306dc2d20939ca",
+        "product_name": "Spark 40",
+        "store_id": "6990780ff9cd0a57ae7ea0e4",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/671e0dc0-7100-4216-aaca-765ec9d00277.webp",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69931a8d82ad98a7161d1aef",
+        "product_name": "Spark 40",
+        "store_id": "6990780ff9cd0a57ae7ea0e4",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/5034716d-433a-472e-b028-e321a1b840e6.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69931a8d82ad98a7161d1aef",
+        "product_name": "Spark 40",
+        "store_id": "6990780ff9cd0a57ae7ea0e4",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/00f18bb6-20a9-4fe3-adec-b97bf0572757.webp",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "699329bc82ad98a7161d1c17",
+        "product_name": "Itel a 50c",
+        "store_id": "6990780ff9cd0a57ae7ea0e4",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/e6aeeb1b-bc1a-4bbd-97c4-fcfc818a2fd3.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "699329bc82ad98a7161d1c17",
+        "product_name": "Itel a 50c",
+        "store_id": "6990780ff9cd0a57ae7ea0e4",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/13e9aa72-1866-4d16-b94a-4f5d6f4f52c9.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "699329bc82ad98a7161d1c17",
+        "product_name": "Itel a 50c",
+        "store_id": "6990780ff9cd0a57ae7ea0e4",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/56b31f17-a2e2-43f5-b9ee-10d907afa266.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69907ff282ad98a7161d180e",
+        "product_name": "Enceinte sans fil Bluetooth à charge solaire extérieure Super Bass, caisson de basses portable, enceinte active, radio FM, prise en charge des fonctions TF/USB/TWS",
+        "store_id": "69907b2782ad98a7161d178d",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/e6f9b1cb-7953-40c7-b166-4533d29a7343.jpeg",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "699081b982ad98a7161d1838",
+        "product_name": "Samsung Galaxy S8",
+        "store_id": "69907b5682ad98a7161d179f",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/938b78ab-77e3-4d59-8533-a8ab26b11b15.jpeg",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "699081b982ad98a7161d1838",
+        "product_name": "Samsung Galaxy S8",
+        "store_id": "69907b5682ad98a7161d179f",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/028962d8-24bd-4939-8623-b3fefa0cf4ca.jpeg",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69931e51ec306dc2d2093a3b",
+        "product_name": "Pop 10",
+        "store_id": "6990780ff9cd0a57ae7ea0e4",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/c2e1d697-3fab-4ecd-95d5-8ac1fcb98c79.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69931e51ec306dc2d2093a3b",
+        "product_name": "Pop 10",
+        "store_id": "6990780ff9cd0a57ae7ea0e4",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/6eb90474-2ae0-42df-af4c-d4354da56077.webp",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69931e51ec306dc2d2093a3b",
+        "product_name": "Pop 10",
+        "store_id": "6990780ff9cd0a57ae7ea0e4",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/87a0491d-21a4-45a2-8700-5c14d9e6d48b.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "6993271a82ad98a7161d1bea",
+        "product_name": "Itel city 100",
+        "store_id": "6990780ff9cd0a57ae7ea0e4",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/3947bc0d-8114-4865-b16c-f6388d4a4c58.jfif",
+        "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+      },
+      {
+        "product_id": "6993271a82ad98a7161d1bea",
+        "product_name": "Itel city 100",
+        "store_id": "6990780ff9cd0a57ae7ea0e4",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/5b2dd765-08a3-4f59-aac6-47474d1598d2.jfif",
+        "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+      },
+      {
+        "product_id": "6993271a82ad98a7161d1bea",
+        "product_name": "Itel city 100",
+        "store_id": "6990780ff9cd0a57ae7ea0e4",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/deefe049-21fc-4e87-b840-236611fc063a.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69809909b600c8f66cd87127",
+        "product_name": "Ensemble pour Garçon \"Terry\"",
+        "store_id": "69457577d5b3b9b87b40a82f",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/69457577d5b3b9b87b40a82f/products/69809909b600c8f66cd87127/images/2227ca8b-d212-42b6-8659-f7a88d50ccbd.jpeg",
+        "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+      },
+      {
+        "product_id": "69831530b600c8f66cd8762f",
+        "product_name": "Salopette Super Hero",
+        "store_id": "69457577d5b3b9b87b40a82f",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/69457577d5b3b9b87b40a82f/products/69831530b600c8f66cd8762f/images/6e3a2829-2f4b-443b-9213-91028a017921.jpeg",
+        "error": "Erreur: The read operation timed out"
+      },
+      {
+        "product_id": "698d96dc6ee9f398fc557204",
+        "product_name": "iPhone 13",
+        "store_id": "698d8513c845344da5ceca60",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/da989a42-a2ae-4309-8371-09d3b59261a1.jpeg",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "698d99826ee9f398fc55722f",
+        "product_name": "iPhone 12promax",
+        "store_id": "698d8513c845344da5ceca60",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/1645089a-3a5f-4368-aa2b-4e5db142a1c0.jpeg",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "696790fd471e178559aae4e5",
+        "product_name": "Survêtement d'été pour homme, 2 pièces, haut décontracté, t-shirt cargo et short",
+        "store_id": "69667438cd500140af2d936d",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/69667438cd500140af2d936d/products/696790fd471e178559aae4e5/images/69506eb5-8ff9-4079-a73e-7bdd4e6be4e7.jpeg",
+        "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+      },
+      {
+        "product_id": "699320b5ec306dc2d2093a96",
+        "product_name": "Smart 10",
+        "store_id": "6990780ff9cd0a57ae7ea0e4",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/efb4a879-c0db-4db2-b844-77679e2e285b.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "699320b5ec306dc2d2093a96",
+        "product_name": "Smart 10",
+        "store_id": "6990780ff9cd0a57ae7ea0e4",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/e1e0a32f-d6a9-437e-bf1d-95bc650b1f77.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "699320b5ec306dc2d2093a96",
+        "product_name": "Smart 10",
+        "store_id": "6990780ff9cd0a57ae7ea0e4",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/927cfd81-c616-448f-b71b-70d1410f19f9.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "699320fc82ad98a7161d1b86",
+        "product_name": "Smart 10",
+        "store_id": "6990780ff9cd0a57ae7ea0e4",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/6309fc31-bab8-4fa2-80b7-d29dbcc5888e.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "699320fc82ad98a7161d1b86",
+        "product_name": "Smart 10",
+        "store_id": "6990780ff9cd0a57ae7ea0e4",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/46521f9b-30ab-404a-b70a-b19c5d031e9a.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "699320fc82ad98a7161d1b86",
+        "product_name": "Smart 10",
+        "store_id": "6990780ff9cd0a57ae7ea0e4",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/18dc67fd-3652-412e-a822-427c78fefad6.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "699322b782ad98a7161d1bcc",
+        "product_name": "Hot 60i",
+        "store_id": "6990780ff9cd0a57ae7ea0e4",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/cceb783f-7713-4b9c-aee0-2d55d3e67916.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "699322b782ad98a7161d1bcc",
+        "product_name": "Hot 60i",
+        "store_id": "6990780ff9cd0a57ae7ea0e4",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/d9e4f031-437d-463e-bac0-5a93225fd5cf.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "699322b782ad98a7161d1bcc",
+        "product_name": "Hot 60i",
+        "store_id": "6990780ff9cd0a57ae7ea0e4",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/ad0c9aee-2bb5-43b9-b619-83f2f30282a6.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69932929ec306dc2d2093b2e",
+        "product_name": "Itel a 50",
+        "store_id": "6990780ff9cd0a57ae7ea0e4",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/1bb85c08-5cbf-4db2-a91c-6b440c86ade4.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69932929ec306dc2d2093b2e",
+        "product_name": "Itel a 50",
+        "store_id": "6990780ff9cd0a57ae7ea0e4",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/068f6da1-67cf-4d74-b681-6033f850da8e.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69932929ec306dc2d2093b2e",
+        "product_name": "Itel a 50",
+        "store_id": "6990780ff9cd0a57ae7ea0e4",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/aa171e60-c534-4b10-9eeb-fd9888f16029.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "698d95c56ee9f398fc5571b4",
+        "product_name": "iPhone 13pro",
+        "store_id": "698d8513c845344da5ceca60",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/17a9f471-e58c-4e2a-902b-7a394b7eb384.jpeg",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "698d9694c845344da5ceca94",
+        "product_name": "iPhone 13promax",
+        "store_id": "698d8513c845344da5ceca60",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/0754b0e9-fc8b-4891-b7bd-ffc04a327150.jpeg",
+        "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+      },
+      {
+        "product_id": "698f02b7e165cc88a82dc881",
+        "product_name": "Combinaison miroir- tiroir",
+        "store_id": "698ee329e165cc88a82dc81c",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/caa6ddd7-495e-4919-89e7-66dcb51afe3e.jpeg",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "698f02b7e165cc88a82dc881",
+        "product_name": "Combinaison miroir- tiroir",
+        "store_id": "698ee329e165cc88a82dc81c",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/3a2ab8c8-0d49-44fa-9122-a3b6e916b1f3.jpeg",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69907dfdf9cd0a57ae7ea156",
+        "product_name": "enceinte portable multifonctionnelle, Haut parleur sans Fil",
+        "store_id": "69907b2782ad98a7161d178d",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/5e1078dd-90cf-459f-a7e3-9d14b8c7b0a7.jpeg",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69710191b600c8f66cd8512e",
+        "product_name": "Sac fourre-tout en cuir, sac à dos rétro",
+        "store_id": "6966520bcd500140af2d91d0",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/6966520bcd500140af2d91d0/products/69710191b600c8f66cd8512e/images/3235e799-5dd5-4703-9482-ca6e69d04169.webp",
+        "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+      },
+      {
+        "product_id": "6993205aec306dc2d2093a77",
+        "product_name": "Infinix smart 10",
+        "store_id": "6990780ff9cd0a57ae7ea0e4",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/fe4b99bf-3095-4c54-920b-377dcb8ef5f4.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "6993205aec306dc2d2093a77",
+        "product_name": "Infinix smart 10",
+        "store_id": "6990780ff9cd0a57ae7ea0e4",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/0491d007-4e77-4cc0-82ae-08811153b209.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "6993205aec306dc2d2093a77",
+        "product_name": "Infinix smart 10",
+        "store_id": "6990780ff9cd0a57ae7ea0e4",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/36593b5e-8a6f-44bf-8eb1-fbdf78b2cd51.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "699335e7ec306dc2d2093c34",
+        "product_name": "Samsung S9",
+        "store_id": "69907b5682ad98a7161d179f",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/c127a5f6-d0dc-48ac-a89e-f1fd8bd89e2b.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "699335e7ec306dc2d2093c34",
+        "product_name": "Samsung S9",
+        "store_id": "69907b5682ad98a7161d179f",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/29986cc4-349d-4c5b-8035-59a57f9f0738.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "699335e7ec306dc2d2093c34",
+        "product_name": "Samsung S9",
+        "store_id": "69907b5682ad98a7161d179f",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/b8780377-1dac-4e8b-bb95-c72328ca0960.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69933918ec306dc2d2093c52",
+        "product_name": "Samsung S10",
+        "store_id": "69907b5682ad98a7161d179f",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/965bd165-de88-428b-b3b3-fc4878a4eded.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69933918ec306dc2d2093c52",
+        "product_name": "Samsung S10",
+        "store_id": "69907b5682ad98a7161d179f",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/4fbba830-0ab9-40d3-9492-99fde5425580.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "691f03c96a0538d67f434601",
+        "product_name": "Montre Plaqué qor LONGINES",
+        "store_id": "68dfdcd038ad4e280e8bb5d5",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/68dfdcd038ad4e280e8bb5d5/products/691f03c96a0538d67f434601/images/87247642-a0f9-490e-9283-350d32076ffc.jpg",
+        "error": "Erreur: The read operation timed out"
+      },
+      {
+        "product_id": "691f04fe6a0538d67f43460a",
+        "product_name": "Montre En Acier Inoxydable CASIO",
+        "store_id": "68dfdcd038ad4e280e8bb5d5",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/68dfdcd038ad4e280e8bb5d5/products/691f04fe6a0538d67f43460a/images/0d9cf5e4-5779-486f-b52a-3540c5749362.jpg",
+        "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+      },
+      {
+        "product_id": "698ef34677089f5926e219f5",
+        "product_name": "Infrarouge avec piles",
+        "store_id": "698ee329e165cc88a82dc81c",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/80811962-fbbe-4666-b867-8069a043fc0b.jpeg",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "6990863bf9cd0a57ae7ea250",
+        "product_name": "bouilloire électrique GDBS YS-002.",
+        "store_id": "699083e382ad98a7161d1853",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/40a92782-b9b4-474d-9f25-55d3c28d286c.jpeg",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69908a4082ad98a7161d191d",
+        "product_name": "Enceinte Bluetooth",
+        "store_id": "699083e382ad98a7161d1853",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/d7d623a8-0fa6-4f68-9cba-a363afd18da1.jpeg",
+        "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+      },
+      {
+        "product_id": "697cb7fbb600c8f66cd8627c",
+        "product_name": "Iphone 13 pro max",
+        "store_id": "697c7f34b600c8f66cd85b19",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/697c7f34b600c8f66cd85b19/products/697cb7fbb600c8f66cd8627c/images/2af71579-dbcc-40cb-b98d-988aa295e10d.jfif",
+        "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+      },
+      {
+        "product_id": "69931edcec306dc2d2093a5d",
+        "product_name": "Pop 10",
+        "store_id": "6990780ff9cd0a57ae7ea0e4",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/1283c803-77dd-440d-b9a4-86834ba857ab.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69931edcec306dc2d2093a5d",
+        "product_name": "Pop 10",
+        "store_id": "6990780ff9cd0a57ae7ea0e4",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/70caaa3e-5a84-4b21-b289-6cd6ce582f20.webp",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69931edcec306dc2d2093a5d",
+        "product_name": "Pop 10",
+        "store_id": "6990780ff9cd0a57ae7ea0e4",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/7265e3e4-f524-4ba5-bf0e-ddb5dd50257b.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "698d96426ee9f398fc5571d2",
+        "product_name": "iPhone 12pro",
+        "store_id": "698d8513c845344da5ceca60",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/e8a3e8df-3c7c-4787-93a9-1c2ece12716a.jpeg",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "698f1b0ce165cc88a82dc898",
+        "product_name": "Mitigeur cuisine",
+        "store_id": "698ee329e165cc88a82dc81c",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/b3b207f2-7355-4213-a8cc-b72d48ba05c3.jpeg",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "6990870782ad98a7161d18ac",
+        "product_name": "Enceinte sans fil Bluetooth à charge solaire extérieure Super Bass, caisson de basses portable, enceinte active, radio FM, prise en charge des fonctions TF/USB/TWS",
+        "store_id": "699083e382ad98a7161d1853",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/34fb1bfe-2c98-4c6c-9034-9905914b3a3b.jpeg",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "697ca835b600c8f66cd85e2c",
+        "product_name": "écouteurs Bluetooth tour de cou (neckband)",
+        "store_id": "6967866d471e178559aae4a8",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/6967866d471e178559aae4a8/products/697ca835b600c8f66cd85e2c/images/3e299052-ab4a-47d1-90c8-7df8228973f3.jpeg",
+        "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+      },
+      {
+        "product_id": "69203bfc8ad539e9289cbeeb",
+        "product_name": "Montre Ucces Way  en Acier Inoxydable",
+        "store_id": "68dfdcd038ad4e280e8bb5d5",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/68dfdcd038ad4e280e8bb5d5/products/69203bfc8ad539e9289cbeeb/images/6e92bf2c-ef0c-42b8-8796-f8ba5188c8e5.jpeg",
+        "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+      },
+      {
+        "product_id": "698f040577089f5926e21a11",
+        "product_name": "robinet pour  eau chaude et froide",
+        "store_id": "698ee329e165cc88a82dc81c",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/f6f351c0-a9d4-4fe2-ae06-f7f8ecac42c0.jpeg",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69908b11f9cd0a57ae7ea2c9",
+        "product_name": "enceinte mobile active Djack, modèle ND-528",
+        "store_id": "699083e382ad98a7161d1853",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/0d6dd000-b5df-41a0-9458-53d6f423010f.jpeg",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "697cb2fdb600c8f66cd86222",
+        "product_name": "Iphone 13",
+        "store_id": "697c7f34b600c8f66cd85b19",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/697c7f34b600c8f66cd85b19/products/697cb2fdb600c8f66cd86222/images/2a8c13f7-3e73-468b-b13f-66720d14d3e9.jfif",
+        "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+      },
+      {
+        "product_id": "69932247ec306dc2d2093ae2",
+        "product_name": "Hot 60i",
+        "store_id": "6990780ff9cd0a57ae7ea0e4",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/6c475c24-698d-4afc-bdd6-0c6a4ae4d077.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69932247ec306dc2d2093ae2",
+        "product_name": "Hot 60i",
+        "store_id": "6990780ff9cd0a57ae7ea0e4",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/3941d0f4-e976-4046-b397-6d9678e51238.jfif",
+        "error": "Erreur: The read operation timed out"
+      },
+      {
+        "product_id": "69932247ec306dc2d2093ae2",
+        "product_name": "Hot 60i",
+        "store_id": "6990780ff9cd0a57ae7ea0e4",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/88d6708e-b366-45c0-be3b-b464b7d4ee73.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69947408ec306dc2d2093e3b",
+        "product_name": "Samsung S8",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/cbd39c9f-8788-46ab-a614-79aa66a1e79d.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69947408ec306dc2d2093e3b",
+        "product_name": "Samsung S8",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/e3a7d799-e8cf-40e4-ac5f-2e4b01bc38c7.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69947408ec306dc2d2093e3b",
+        "product_name": "Samsung S8",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/92ad5dbc-2856-445f-b1d6-b321b3532ec5.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "6994754082ad98a7161d1eeb",
+        "product_name": "Samsung S9",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/f03f4356-0826-4950-84d9-65d3196a4ea6.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "6994754082ad98a7161d1eeb",
+        "product_name": "Samsung S9",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/6116d67e-2206-49cc-82da-4aadb824e777.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "6994754082ad98a7161d1eeb",
+        "product_name": "Samsung S9",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/a7944c05-0471-473f-b35c-f49ddf0b6d95.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "6994768582ad98a7161d1f09",
+        "product_name": "Samsung S10",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/74c26041-3e95-4da1-a49e-d0c42b8febd6.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "6994768582ad98a7161d1f09",
+        "product_name": "Samsung S10",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/dba221e7-c632-4219-a486-b1e5121ff0b0.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "6994768582ad98a7161d1f09",
+        "product_name": "Samsung S10",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/1c11ddde-68d3-4dcc-828d-68fe159939f6.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "699477c882ad98a7161d1f26",
+        "product_name": "Samsung S10+",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/1255821f-0f96-436b-b981-40d9cef21f49.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "699477c882ad98a7161d1f26",
+        "product_name": "Samsung S10+",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/c1694cab-3d19-4558-b955-e9b3b5a7fcdf.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "699477c882ad98a7161d1f26",
+        "product_name": "Samsung S10+",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/5335e2a9-5d71-47aa-9948-e69491d486f6.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69947aeb82ad98a7161d1f44",
+        "product_name": "Samsung S10 5G",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/bcfb76bf-d14b-4668-b369-8544c3dd4148.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69947aeb82ad98a7161d1f44",
+        "product_name": "Samsung S10 5G",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/7041bf41-b595-485a-a8d5-f01290283823.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69947aeb82ad98a7161d1f44",
+        "product_name": "Samsung S10 5G",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/1219d857-e95d-4e13-bfd2-7a307f2eed66.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69947cd482ad98a7161d1f62",
+        "product_name": "Samsung S20 5G",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/6524135f-3b08-4e3c-b7cb-e4cca738866e.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69947cd482ad98a7161d1f62",
+        "product_name": "Samsung S20 5G",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/6f7dd1e5-a2a9-40a6-8f7a-500bfb1cacd0.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69947cd482ad98a7161d1f62",
+        "product_name": "Samsung S20 5G",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/f84af441-f8e1-4fb8-9aee-0633e5f5054e.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "6994834782ad98a7161d1f84",
+        "product_name": "Samsung S20+ 5G",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/b66f0d37-7216-489f-b405-d813d43d850b.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "6994834782ad98a7161d1f84",
+        "product_name": "Samsung S20+ 5G",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/a945f1a5-b0ff-429f-9de7-af9f9b3648e8.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "6994834782ad98a7161d1f84",
+        "product_name": "Samsung S20+ 5G",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/07925f05-394f-4255-8b8a-14d02654eef8.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "699483e782ad98a7161d1fa2",
+        "product_name": "Samsung S20+ 5G",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/1f9e221c-c715-44b3-8faa-cbcb3fa2e40a.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "699483e782ad98a7161d1fa2",
+        "product_name": "Samsung S20+ 5G",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/58ef9d88-2014-449b-a2aa-84c14ae04e1b.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "699483e782ad98a7161d1fa2",
+        "product_name": "Samsung S20+ 5G",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/aee704ac-43c1-4f9b-8b31-5f4cfa3d3ee2.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "6994847d82ad98a7161d1fc1",
+        "product_name": "Samsung S20ultra",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/4b6e955b-07d0-4c73-b952-46f87603e14c.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "6994847d82ad98a7161d1fc1",
+        "product_name": "Samsung S20ultra",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/295cb437-4cef-42ff-9878-97f230e7cebb.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "6994847d82ad98a7161d1fc1",
+        "product_name": "Samsung S20ultra",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/0ab0cc66-9749-4244-8fdc-da4105d396bf.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "699484c3ec306dc2d2093ed9",
+        "product_name": "Samsung S20ultra",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/7b21ea24-ab95-4e7a-9ff2-75bdf561fefb.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "699484c3ec306dc2d2093ed9",
+        "product_name": "Samsung S20ultra",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/f74ee9c5-52ed-4b3b-9c38-c9ea0f0d6798.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "699484c3ec306dc2d2093ed9",
+        "product_name": "Samsung S20ultra",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/02b07014-6fb2-45fc-ae5c-02ca07a5f353.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "699489f9ec306dc2d2093efb",
+        "product_name": "Samsung S21 5G",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/49201c64-6d09-405c-9805-a53d61ccab19.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "699489f9ec306dc2d2093efb",
+        "product_name": "Samsung S21 5G",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/fd755aa9-eb93-4431-ab42-30e90c0c502e.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "699489f9ec306dc2d2093efb",
+        "product_name": "Samsung S21 5G",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/d57c2821-8187-4d37-ab55-2a4c113119ba.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "699585b3ec306dc2d2093f71",
+        "product_name": "Samsung S21+5G",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/c89c6f9a-bfad-437a-b8a3-1ca4a16b17fe.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "699585b3ec306dc2d2093f71",
+        "product_name": "Samsung S21+5G",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/b98f05b9-ef89-4987-82ae-6cbd9238418a.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "6995860782ad98a7161d2076",
+        "product_name": "Samsung S21+5G",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/3758c45d-79d8-4c5d-afa6-8303e49f188e.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "6995860782ad98a7161d2076",
+        "product_name": "Samsung S21+5G",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/a7812ae7-6555-498f-8456-fb9f92b33a4a.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69958b37ec306dc2d2093f9e",
+        "product_name": "Samsung S21ultra5G",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/63233b84-1814-4d4d-8b0b-95317fdeb294.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69958b37ec306dc2d2093f9e",
+        "product_name": "Samsung S21ultra5G",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/b37ab4c6-be4d-46ae-8502-336e15cd862e.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69958b37ec306dc2d2093f9e",
+        "product_name": "Samsung S21ultra5G",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/cb04d59b-bb66-476c-8516-7f9e4635a472.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69958c08ec306dc2d2093fbb",
+        "product_name": "Samsung S22 5G",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/d4f0292d-3c4d-4024-92e7-021557a7f505.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69958c08ec306dc2d2093fbb",
+        "product_name": "Samsung S22 5G",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/92069924-7502-4646-90e5-aba5df77b54c.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69958c08ec306dc2d2093fbb",
+        "product_name": "Samsung S22 5G",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/c543e34e-3b7a-4678-b11f-76d43e17b194.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69958dd6ec306dc2d2093fd2",
+        "product_name": "Samsung S22ultra 5G",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/6e0944bb-121b-47a9-80f8-47632f52cb5e.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69958dd6ec306dc2d2093fd2",
+        "product_name": "Samsung S22ultra 5G",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/8984c453-6574-4359-bc01-9dc1e0a9f4ba.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69958dd6ec306dc2d2093fd2",
+        "product_name": "Samsung S22ultra 5G",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/4fb0b54b-3da5-41f7-9456-c261ce8a3cdb.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69958f22ec306dc2d2093ff1",
+        "product_name": "Samsung A 40s",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/ea463937-670b-4a44-84a8-f8ea7a0cc111.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69958f22ec306dc2d2093ff1",
+        "product_name": "Samsung A 40s",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/4a26a7d4-a3f1-41b2-bb62-a447df6b9150.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69958f22ec306dc2d2093ff1",
+        "product_name": "Samsung A 40s",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/bdd4f457-2ec3-474a-9778-9d5b67ccbd7e.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "6995907e82ad98a7161d20d4",
+        "product_name": "Samsung C8",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/6dbded38-6935-47a0-9352-8ffa10f152a9.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "6995907e82ad98a7161d20d4",
+        "product_name": "Samsung C8",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/829f1ad8-2ee5-421f-956a-72854709699d.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "6995907e82ad98a7161d20d4",
+        "product_name": "Samsung C8",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/5c7c81a9-64c2-4968-8ccb-4f70c390bc13.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69959469ec306dc2d209401f",
+        "product_name": "Samsung A8s",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/fab0cbd8-6b8a-4f1b-934a-99913f5589b9.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69959469ec306dc2d209401f",
+        "product_name": "Samsung A8s",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/3eee3a42-ddd8-48b0-948d-91bbe2c2d302.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69959469ec306dc2d209401f",
+        "product_name": "Samsung A8s",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/4e721342-103b-4622-89b3-28f5b067c168.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69959513ec306dc2d209403b",
+        "product_name": "Samsung A60",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/fe9c91f4-0ae6-41dc-bdbf-84794d1d21f6.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69959513ec306dc2d209403b",
+        "product_name": "Samsung A60",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/ea0af6be-37a3-49cc-95f1-12ce1cfc961a.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69959513ec306dc2d209403b",
+        "product_name": "Samsung A60",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/a8d224e1-93f5-4d9d-9452-88351c2e767c.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "699595d382ad98a7161d2116",
+        "product_name": "Samsung A51",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/7a34b27b-60a1-4c94-b5e5-41b37aecd77c.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "699595d382ad98a7161d2116",
+        "product_name": "Samsung A51",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/16eb07f8-ce50-4966-ba04-2ee01dcf8d41.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "699596cb82ad98a7161d2132",
+        "product_name": "Samsung A71 5G",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/450b14b9-c86e-4f8f-899b-86bfefacda94.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "699596cb82ad98a7161d2132",
+        "product_name": "Samsung A71 5G",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/23ffff29-a85a-4c7d-bab2-dd28d6c78e44.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "699596cb82ad98a7161d2132",
+        "product_name": "Samsung A71 5G",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/072f2c10-6f29-4187-875d-55f40f641ea8.jfif",
+        "error": "Erreur: The read operation timed out"
+      },
+      {
+        "product_id": "69959c4bec306dc2d2094083",
+        "product_name": "Samsung Flip 3",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/d9c2ecee-646a-472d-a6f7-a893cd36e858.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69959c4bec306dc2d2094083",
+        "product_name": "Samsung Flip 3",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/56d949f8-fe1b-40a5-911b-62262f4a083c.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69959c4bec306dc2d2094083",
+        "product_name": "Samsung Flip 3",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/958d3402-2bf7-4f71-9787-fb1d75d4938d.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69959c8382ad98a7161d2160",
+        "product_name": "Samsung Flip 3",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/77fd27f3-a34f-4fb3-b065-9a49dca44f8a.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69959c8382ad98a7161d2160",
+        "product_name": "Samsung Flip 3",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/34c297a9-e070-448f-b5c5-8efaa3b65d86.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69959c8382ad98a7161d2160",
+        "product_name": "Samsung Flip 3",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/5931f4a2-afe9-4e2b-97ad-42d33e1cfad9.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69959d0882ad98a7161d217d",
+        "product_name": "Samsung Flip 4",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/4788a234-4732-4ac3-8d8e-6a9041c53fc4.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69959d0882ad98a7161d217d",
+        "product_name": "Samsung Flip 4",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/c2cd9530-2a1f-4a39-8770-c4a0afa9cb81.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69959d0882ad98a7161d217d",
+        "product_name": "Samsung Flip 4",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/fade16e5-caa0-4573-8477-3c2a1f78ea76.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69959d43ec306dc2d20940bf",
+        "product_name": "Samsung Flip 4",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/2a3f1fa4-c76f-4c6e-b214-974bd3f57622.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69959d43ec306dc2d20940bf",
+        "product_name": "Samsung Flip 4",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/110c63b7-a9c5-4c40-84ff-61d7189ffe53.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69959d43ec306dc2d20940bf",
+        "product_name": "Samsung Flip 4",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/11306681-f67c-478e-9ee8-545232f8c254.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69959dee82ad98a7161d21a9",
+        "product_name": "Samsung Fold 2",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/76cb53a6-51c7-4d8e-a999-940cead0178e.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69959dee82ad98a7161d21a9",
+        "product_name": "Samsung Fold 2",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/c126bac9-a5f3-426b-adf3-ba68912d7b95.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69959e99ec306dc2d20940eb",
+        "product_name": "Samsung Fold 3",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/f83cd56f-ef07-4970-a43c-84e02ae42ddb.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69959e99ec306dc2d20940eb",
+        "product_name": "Samsung Fold 3",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/f0e9c462-eca9-4b71-b17b-24a38c4a344a.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69959e99ec306dc2d20940eb",
+        "product_name": "Samsung Fold 3",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/887e6451-5249-4b25-81de-30ad3cf6c310.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69959f1482ad98a7161d21da",
+        "product_name": "Samsung Fold 4",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/36af01e9-f318-4cec-a4c3-7615de115d36.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69959f1482ad98a7161d21da",
+        "product_name": "Samsung Fold 4",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/bee74ccb-c8f1-412e-a103-b0d80453e2d0.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69959f1482ad98a7161d21da",
+        "product_name": "Samsung Fold 4",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/0f6ca0de-c9db-4d19-af90-4124a06de7cf.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69959faeec306dc2d2094120",
+        "product_name": "Samsung Fold 5",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/6d10908a-2b41-4677-bd6b-d96b8b40c992.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69959faeec306dc2d2094120",
+        "product_name": "Samsung Fold 5",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/bac11cdc-95c7-459c-b236-9b10b2f20b95.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69959faeec306dc2d2094120",
+        "product_name": "Samsung Fold 5",
+        "store_id": "6994687fec306dc2d2093e20",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/be1f7289-32d2-4000-847b-dc26a646ad8a.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "6995bb5b82ad98a7161d224d",
+        "product_name": "Spark 40",
+        "store_id": "6995b9a082ad98a7161d2221",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/179e3a6a-7dce-4c54-a0cf-b2be6df72ff6.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "6995bb5b82ad98a7161d224d",
+        "product_name": "Spark 40",
+        "store_id": "6995b9a082ad98a7161d2221",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/92db5815-1b54-4662-bf65-ad18ffa7e04f.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "6995bb5b82ad98a7161d224d",
+        "product_name": "Spark 40",
+        "store_id": "6995b9a082ad98a7161d2221",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/16b97fb0-0bf1-4f48-bcc4-8db1427727c6.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "6995bbad82ad98a7161d226b",
+        "product_name": "Spark 40",
+        "store_id": "6995b9a082ad98a7161d2221",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/a0a7c716-962d-4b9b-8131-d4f54f60e99b.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "6995bbad82ad98a7161d226b",
+        "product_name": "Spark 40",
+        "store_id": "6995b9a082ad98a7161d2221",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/26768873-35fd-40d6-bfb1-3e0eab4e4c6b.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "6995bbad82ad98a7161d226b",
+        "product_name": "Spark 40",
+        "store_id": "6995b9a082ad98a7161d2221",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/cfd83b70-171d-4323-99b3-35a562f04714.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "6995c8fc82ad98a7161d2286",
+        "product_name": "Pop 10",
+        "store_id": "6995b9a082ad98a7161d2221",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/8896dd2a-3cf0-468e-86f7-80a1bece04f8.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "6995c8fc82ad98a7161d2286",
+        "product_name": "Pop 10",
+        "store_id": "6995b9a082ad98a7161d2221",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/d2218df7-4cb5-47b3-8525-9a71c442fe6d.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "6995c9e5ec306dc2d20941aa",
+        "product_name": "Pop 10",
+        "store_id": "6995b9a082ad98a7161d2221",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/19e183f3-35df-4397-b4b3-e9ab7c3500b9.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "6995c9e5ec306dc2d20941aa",
+        "product_name": "Pop 10",
+        "store_id": "6995b9a082ad98a7161d2221",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/5d7ead04-19e4-4ae6-ab8f-03b024d1a0f6.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "6995cbbd82ad98a7161d22b4",
+        "product_name": "Infinix smart 10",
+        "store_id": "6995b9a082ad98a7161d2221",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/12851ae8-dc86-4910-94b1-3a1063bd28c8.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "6995cbbd82ad98a7161d22b4",
+        "product_name": "Infinix smart 10",
+        "store_id": "6995b9a082ad98a7161d2221",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/c627944f-5390-4cda-b719-5ecd5c835ae8.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "6995cbbd82ad98a7161d22b4",
+        "product_name": "Infinix smart 10",
+        "store_id": "6995b9a082ad98a7161d2221",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/bd526915-90da-42e8-bd8d-16a11c4ba967.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "6995cc16ec306dc2d20941d6",
+        "product_name": "Infinix smart 10",
+        "store_id": "6995b9a082ad98a7161d2221",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/2e9df5de-4d7f-42c0-97d3-93123d4e3c20.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "6995cc16ec306dc2d20941d6",
+        "product_name": "Infinix smart 10",
+        "store_id": "6995b9a082ad98a7161d2221",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/9016f2f1-eca5-478c-a9c8-97b5b864eb8b.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "6995cc16ec306dc2d20941d6",
+        "product_name": "Infinix smart 10",
+        "store_id": "6995b9a082ad98a7161d2221",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/14c8229f-c84e-451c-832a-89e5785f1cdb.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "6995cc8282ad98a7161d22e0",
+        "product_name": "Infinix smart 10",
+        "store_id": "6995b9a082ad98a7161d2221",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/5216f61d-2452-48b8-a3fc-c8ea11c999b1.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "6995cc8282ad98a7161d22e0",
+        "product_name": "Infinix smart 10",
+        "store_id": "6995b9a082ad98a7161d2221",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/90e00d98-9122-43c5-82c7-4b8ab4135a64.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "6995cc8282ad98a7161d22e0",
+        "product_name": "Infinix smart 10",
+        "store_id": "6995b9a082ad98a7161d2221",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/493b65f4-c3de-4ec4-9b5b-e3ab32d87a90.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "6995cdbfec306dc2d2094208",
+        "product_name": "Infinix Hot 60i",
+        "store_id": "6995b9a082ad98a7161d2221",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/f44fa528-a083-4a2e-ad5e-4e17eb2751ae.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "6995cdbfec306dc2d2094208",
+        "product_name": "Infinix Hot 60i",
+        "store_id": "6995b9a082ad98a7161d2221",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/0ca207ee-8705-4b9b-b4ec-999f47aa6632.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "6995cdbfec306dc2d2094208",
+        "product_name": "Infinix Hot 60i",
+        "store_id": "6995b9a082ad98a7161d2221",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/239001f5-95bb-4b66-9c98-292589c96275.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "6995ce0282ad98a7161d230d",
+        "product_name": "Infinix Hot 60i",
+        "store_id": "6995b9a082ad98a7161d2221",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/ae6d1d97-9aec-4233-9777-5bc3c3936a93.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "6995ce0282ad98a7161d230d",
+        "product_name": "Infinix Hot 60i",
+        "store_id": "6995b9a082ad98a7161d2221",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/65a85e9e-3d62-4a5c-b355-b0ba9aaa66d1.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "6995ce0282ad98a7161d230d",
+        "product_name": "Infinix Hot 60i",
+        "store_id": "6995b9a082ad98a7161d2221",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/ad802424-7a84-4edc-8709-eb31ad41bd34.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "6995d0ad82ad98a7161d232b",
+        "product_name": "Infinix Note 50",
+        "store_id": "6995b9a082ad98a7161d2221",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/0de6bc34-1c3a-4279-aaff-ca845f9170c2.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "6995d0ad82ad98a7161d232b",
+        "product_name": "Infinix Note 50",
+        "store_id": "6995b9a082ad98a7161d2221",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/6b229fea-898c-4041-891e-a72ffc58d831.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "6995d0ad82ad98a7161d232b",
+        "product_name": "Infinix Note 50",
+        "store_id": "6995b9a082ad98a7161d2221",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/3e630883-3a1d-422b-8ac3-8d080447d8b0.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "6995db8382ad98a7161d234a",
+        "product_name": "Infinix Note 50 pro",
+        "store_id": "6995b9a082ad98a7161d2221",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/33f70538-f53d-4f87-9be1-794a38a42eac.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "6995db8382ad98a7161d234a",
+        "product_name": "Infinix Note 50 pro",
+        "store_id": "6995b9a082ad98a7161d2221",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/fb0fafb3-3011-4528-9c24-65eeffbfc54a.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "6995db8382ad98a7161d234a",
+        "product_name": "Infinix Note 50 pro",
+        "store_id": "6995b9a082ad98a7161d2221",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/ea2d6ccb-0ef6-4f8f-ae5a-3ff209d98e1c.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "6995e068ec306dc2d2094256",
+        "product_name": "Itel city 100",
+        "store_id": "6995b9a082ad98a7161d2221",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/d5114ff6-4213-43a5-8935-77ef2cee740b.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "6995e068ec306dc2d2094256",
+        "product_name": "Itel city 100",
+        "store_id": "6995b9a082ad98a7161d2221",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/6d5ca1a9-20d4-421a-9409-0d6446da71c7.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "6995e068ec306dc2d2094256",
+        "product_name": "Itel city 100",
+        "store_id": "6995b9a082ad98a7161d2221",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/f5c7d8a4-0885-466c-80eb-41f26ceae45a.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "6995e0f6ec306dc2d2094274",
+        "product_name": "Itel A 100c",
+        "store_id": "6995b9a082ad98a7161d2221",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/3fee14c3-abba-488d-97e8-c4457da297f8.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "6995e0f6ec306dc2d2094274",
+        "product_name": "Itel A 100c",
+        "store_id": "6995b9a082ad98a7161d2221",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/d2c780fa-22ef-46c9-a0da-2ad0cc31f8f9.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "6995e0f6ec306dc2d2094274",
+        "product_name": "Itel A 100c",
+        "store_id": "6995b9a082ad98a7161d2221",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/f321a15a-61a4-4a91-97a0-be1f03511377.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "6995e16782ad98a7161d2385",
+        "product_name": "Itel A 50",
+        "store_id": "6995b9a082ad98a7161d2221",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/0fb8ac7f-397f-4522-ab00-283a9a717701.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "6995e16782ad98a7161d2385",
+        "product_name": "Itel A 50",
+        "store_id": "6995b9a082ad98a7161d2221",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/c481a94f-7995-4e05-b32f-b348aec35cba.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "6995e16782ad98a7161d2385",
+        "product_name": "Itel A 50",
+        "store_id": "6995b9a082ad98a7161d2221",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/7725a34c-5594-492d-a7a8-b9874da38379.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "6995e1e0ec306dc2d20942a0",
+        "product_name": "Itel A50c",
+        "store_id": "6995b9a082ad98a7161d2221",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/4e81fddb-7da0-4036-8838-9cc2ddeb5bb9.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "6995e1e0ec306dc2d20942a0",
+        "product_name": "Itel A50c",
+        "store_id": "6995b9a082ad98a7161d2221",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/b0af049f-bc51-4d9d-b533-2f7b33e19ea3.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "6995e1e0ec306dc2d20942a0",
+        "product_name": "Itel A50c",
+        "store_id": "6995b9a082ad98a7161d2221",
+        "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/4ac4e44d-c0dc-4a5b-83dc-7331f79c6292.jfif",
+        "error": "Erreur HTTP 404: Not Found"
+      },
+      {
+        "product_id": "69982dd944189fa91ef4558a",
+        "product_name": "Pantalon de jogging \"Stacked\" à rayures incurvées et fermetures éclair",
+        "store_id": "698ee42ae165cc88a82dc82d",
+        "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/f2579eaf-cbba-454b-8749-1ab9434b1e01.jpeg",
+        "error": "Erreur HTTP 403: Forbidden"
+      },
+      {
+        "product_id": "6998329044189fa91ef45660",
+        "product_name": "ordinateur",
+        "store_id": "69983139f4ac82a612714f6f",
+        "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/85afdb10-832d-478a-aaea-4a038dbf40cb.jpeg",
+        "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+      },
+      {
+        "product_id": "6998329044189fa91ef45660",
+        "product_name": "ordinateur",
+        "store_id": "69983139f4ac82a612714f6f",
+        "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/1855b67a-67f2-4e4f-93cf-9e6f9719f280.jpeg",
+        "error": "Erreur HTTP 403: Forbidden"
+      },
+      {
+        "product_id": "6998329044189fa91ef45660",
+        "product_name": "ordinateur",
+        "store_id": "69983139f4ac82a612714f6f",
+        "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/c46cbe6f-6af4-4295-b1b2-a709a9f01d70.jpeg",
+        "error": "Erreur HTTP 403: Forbidden"
+      },
+      {
+        "product_id": "69983331f4ac82a612714fa7",
+        "product_name": "ordinateur",
+        "store_id": "69983139f4ac82a612714f6f",
+        "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/dab01b29-4c62-4621-8e2d-81c1ae87284f.jpeg",
+        "error": "Erreur HTTP 403: Forbidden"
+      },
+      {
+        "product_id": "69983331f4ac82a612714fa7",
+        "product_name": "ordinateur",
+        "store_id": "69983139f4ac82a612714f6f",
+        "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/e40b7b0f-3eb2-4031-bc49-72f5d4c18a6a.jpeg",
+        "error": "Erreur HTTP 403: Forbidden"
+      },
+      {
+        "product_id": "69983331f4ac82a612714fa7",
+        "product_name": "ordinateur",
+        "store_id": "69983139f4ac82a612714f6f",
+        "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/3519eee5-2422-4acc-94c5-ebbdc23ca265.jpeg",
+        "error": "Erreur HTTP 403: Forbidden"
+      },
+      {
+        "product_id": "6998343d44189fa91ef4568f",
+        "product_name": "ordinateur",
+        "store_id": "69983139f4ac82a612714f6f",
+        "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/1c4ff02a-a81c-42f1-b502-27667042338a.jpeg",
+        "error": "Erreur HTTP 403: Forbidden"
+      },
+      {
+        "product_id": "6998343d44189fa91ef4568f",
+        "product_name": "ordinateur",
+        "store_id": "69983139f4ac82a612714f6f",
+        "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/46c77f35-c4b7-47a0-8bf1-73021ea3b327.jpeg",
+        "error": "Erreur HTTP 403: Forbidden"
+      },
+      {
+        "product_id": "6998343d44189fa91ef4568f",
+        "product_name": "ordinateur",
+        "store_id": "69983139f4ac82a612714f6f",
+        "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/70c11d1e-279e-43c6-88a1-823ff0bdaa49.jpeg",
+        "error": "Erreur HTTP 403: Forbidden"
+      },
+      {
+        "product_id": "699839b5f4ac82a612715031",
+        "product_name": "Pantalon en jean noir à motifs monogrammés et incrustations de strass.",
+        "store_id": "698ee42ae165cc88a82dc82d",
+        "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/3bb74d75-0e31-42a5-8098-e6e093329238.jpeg",
+        "error": "Erreur HTTP 403: Forbidden"
+      },
+      {
+        "product_id": "699840d9f4ac82a6127150d6",
+        "product_name": "Sacoches bandoulière de style \"Saddle\" à monogramme.",
+        "store_id": "698ee42ae165cc88a82dc82d",
+        "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/6f04a839-a9b7-4b19-8498-ab5e0d493a22.jpeg",
+        "error": "Erreur HTTP 403: Forbidden"
+      },
+      {
+        "product_id": "699846a044189fa91ef457d0",
+        "product_name": "ordinateur",
+        "store_id": "69983139f4ac82a612714f6f",
+        "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/9a2ce1aa-68e7-4f3f-b9bc-2a53c99e80ba.jpeg",
+        "error": "Erreur HTTP 403: Forbidden"
+      },
+      {
+        "product_id": "699846a044189fa91ef457d0",
+        "product_name": "ordinateur",
+        "store_id": "69983139f4ac82a612714f6f",
+        "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/59a08af1-44dd-4956-b2e3-e8b91ad362be.jpeg",
+        "error": "Erreur HTTP 403: Forbidden"
+      },
+      {
+        "product_id": "699846a044189fa91ef457d0",
+        "product_name": "ordinateur",
+        "store_id": "69983139f4ac82a612714f6f",
+        "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/1cf16a3d-21c5-4485-a0c3-742ff6bea32a.jpeg",
+        "error": "Erreur HTTP 403: Forbidden"
+      },
+      {
+        "product_id": "699852d6f4ac82a612715157",
+        "product_name": "Sacoche bandoulière rectangulaire à clous pyramidaux.",
+        "store_id": "698ee42ae165cc88a82dc82d",
+        "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/d0af2fd2-2646-47f7-8df6-16e6092a951c.jpeg",
+        "error": "Erreur HTTP 403: Forbidden"
+      },
+      {
+        "product_id": "69985dd544189fa91ef45819",
+        "product_name": "Mini-sacs sacoches rigides en tissu écossais à détails métalliques",
+        "store_id": "698ee42ae165cc88a82dc82d",
+        "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/f1b42be5-4863-4d63-8e51-eab246e61207.jpeg",
+        "error": "Erreur HTTP 403: Forbidden"
+      },
+      {
+        "product_id": "69985e2a44189fa91ef45839",
+        "product_name": "Sacoche bandoulière Sunman à texture matelassée géométrique",
+        "store_id": "698ee42ae165cc88a82dc82d",
+        "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/0a53ec40-625d-4444-9a4c-9e60011f6e82.jpeg",
+        "error": "Erreur HTTP 403: Forbidden"
+      },
+      {
+        "product_id": "69985e9a44189fa91ef45858",
+        "product_name": "T-shirts Amiri à col rond et logo brodé.",
+        "store_id": "698ee42ae165cc88a82dc82d",
+        "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/6b8fb9cc-e363-48d5-bd77-a0071d4cbeff.jpeg",
+        "error": "Erreur HTTP 403: Forbidden"
+      },
+      {
+        "product_id": "69985f0544189fa91ef45875",
+        "product_name": "T-shirts à manches courtes de la marque Alo.",
+        "store_id": "698ee42ae165cc88a82dc82d",
+        "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/853a97bc-3a3d-4667-8120-e776af8fc7c5.jpeg",
+        "error": "Erreur HTTP 403: Forbidden"
+      },
+      {
+        "product_id": "69985f56f4ac82a6127151d9",
+        "product_name": "Pantalon de jogging en molleton délavé à trois bandes.",
+        "store_id": "698ee42ae165cc88a82dc82d",
+        "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/df7f1cc7-2428-4494-981e-f08bde5531cf.jpeg",
+        "error": "Erreur HTTP 403: Forbidden"
+      },
+      {
+        "product_id": "69985fa844189fa91ef458a2",
+        "product_name": "Bombardier en fausse fourrure noire à col classique.",
+        "store_id": "698ee42ae165cc88a82dc82d",
+        "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/274db1c0-1bd6-4e5f-a189-4f5a747d2a20.jpeg",
+        "error": "Erreur HTTP 403: Forbidden"
+      },
+      {
+        "product_id": "699860adf4ac82a612715205",
+        "product_name": "Baskets New Balance",
+        "store_id": "698ee42ae165cc88a82dc82d",
+        "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/7fa51e0c-2dcf-48eb-8b22-fe8caf58fa4d.jpeg",
+        "error": "Erreur HTTP 403: Forbidden"
+      },
+      {
+        "product_id": "6998610cf4ac82a612715224",
+        "product_name": "Baskets Nike Air Max bicolores à semelle compensée.",
+        "store_id": "698ee42ae165cc88a82dc82d",
+        "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/e3227c29-2277-4536-ba56-b8dd2406ef96.jpeg",
+        "error": "Erreur HTTP 403: Forbidden"
+      },
+      {
+        "product_id": "6998622cf4ac82a61271523a",
+        "product_name": "ordinateur",
+        "store_id": "69983139f4ac82a612714f6f",
+        "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/e611fcca-f2b5-4aaa-8c95-a2fc8cfc566e.jpeg",
+        "error": "Erreur HTTP 403: Forbidden"
+      },
+      {
+        "product_id": "6998622cf4ac82a61271523a",
+        "product_name": "ordinateur",
+        "store_id": "69983139f4ac82a612714f6f",
+        "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/e48dc47b-fbe6-439a-98a4-33793bd3262d.jpeg",
+        "error": "Erreur HTTP 403: Forbidden"
+      },
+      {
+        "product_id": "6998622cf4ac82a61271523a",
+        "product_name": "ordinateur",
+        "store_id": "69983139f4ac82a612714f6f",
+        "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/13bbd977-8e83-4c67-a014-7bdaf24869ca.jpeg",
+        "error": "Erreur HTTP 403: Forbidden"
+      },
+      {
+        "product_id": "699862edf4ac82a61271526a",
+        "product_name": "ordinateur",
+        "store_id": "69983139f4ac82a612714f6f",
+        "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/2ffc9cd2-a7e1-416f-a332-dca621149099.jpeg",
+        "error": "Erreur HTTP 403: Forbidden"
+      },
+      {
+        "product_id": "699862edf4ac82a61271526a",
+        "product_name": "ordinateur",
+        "store_id": "69983139f4ac82a612714f6f",
+        "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/ed0b0808-88fa-45b5-9d7a-fa5eb2dc6403.jpeg",
+        "error": "Erreur HTTP 403: Forbidden"
+      },
+      {
+        "product_id": "699862edf4ac82a61271526a",
+        "product_name": "ordinateur",
+        "store_id": "69983139f4ac82a612714f6f",
+        "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/f197449d-4129-46dc-b343-af8c20427bc6.jpeg",
+        "error": "Erreur HTTP 403: Forbidden"
+      },
+      {
+        "product_id": "6998632ef4ac82a61271528c",
+        "product_name": "Baskets Adidas Campus 00s",
+        "store_id": "698ee42ae165cc88a82dc82d",
+        "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/6c6f5bda-c2bd-457c-b84b-5d4d4c2ce841.jpeg",
+        "error": "Erreur HTTP 403: Forbidden"
+      },
+      {
+        "product_id": "69986a8744189fa91ef45916",
+        "product_name": "Ensemble composé d'un t-shirt rouge vif, d'un pantalon cintré noir et d'un foulard coloré.",
+        "store_id": "698ee42ae165cc88a82dc82d",
+        "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/baee7cdd-fc55-4656-9aee-5e6b20070f0a.jpeg",
+        "error": "Erreur HTTP 403: Forbidden"
+      },
+      {
+        "product_id": "699870df44189fa91ef45935",
+        "product_name": "aillot de football rétro du Cameroun \"Le Continent\"",
+        "store_id": "698ee42ae165cc88a82dc82d",
+        "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/7bd76e5a-4290-41bc-88e7-0c1902f25583.jpeg",
+        "error": "Erreur HTTP 403: Forbidden"
+      },
+      {
+        "product_id": "699870df44189fa91ef45935",
+        "product_name": "aillot de football rétro du Cameroun \"Le Continent\"",
+        "store_id": "698ee42ae165cc88a82dc82d",
+        "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/c58bedf5-ffd5-4b4b-a106-9b2f0a19cbc1.jpeg",
+        "error": "Erreur HTTP 403: Forbidden"
+      },
+      {
+        "product_id": "699871e0f4ac82a6127152c8",
+        "product_name": "Chaussures de ville à bout renforcé de strass.",
+        "store_id": "698ee42ae165cc88a82dc82d",
+        "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/0963d2ae-8629-473f-80e3-2facc8edcc12.jpeg",
+        "error": "Erreur HTTP 403: Forbidden"
+      }
+    ],
+    "errors_by_store_by_product": [
+      {
+        "store_id": "68d14a1ab72870679c95979a",
+        "store_name": "N/A",
+        "store_whatsapp": "+237671886358",
+        "failed_count": 12,
+        "products": [
+          {
+            "product_id": "68f2205f911727cf9d8415aa",
+            "product_name": "iPhone 17 Pro - 512 Go",
+            "failed_count": 1,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/68d14a1ab72870679c95979a/products/68f2205f911727cf9d8415aa/images/84687a6d-fd31-4b08-86aa-737f07e15264.jpg",
+                "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+              }
+            ]
+          },
+          {
+            "product_id": "68f2211d911727cf9d8415c4",
+            "product_name": "iPhone 17 Pro - 256 Go",
+            "failed_count": 1,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/68d14a1ab72870679c95979a/products/68f2211d911727cf9d8415c4/images/b47c572b-1df4-48d5-aeb9-63fc720e6266.jpg",
+                "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+              }
+            ]
+          },
+          {
+            "product_id": "68f5f034d6e436b616c8f75d",
+            "product_name": "iPhone 15 Pro Max- 256 Go",
+            "failed_count": 1,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/68d14a1ab72870679c95979a/products/68f5f034d6e436b616c8f75d/images/135ea5b3-8614-4133-8a4d-431175b875a3.jpg",
+                "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+              }
+            ]
+          },
+          {
+            "product_id": "68f897753360cee9b6ae7466",
+            "product_name": "iPhone 13 Pro Max 128GB",
+            "failed_count": 2,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/68d14a1ab72870679c95979a/products/68f897753360cee9b6ae7466/images/6f9ff790-1931-4ec7-bda9-a4f1e1af0f27.png",
+                "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/68d14a1ab72870679c95979a/products/68f897753360cee9b6ae7466/images/c467ae37-7dc4-4409-80b1-8a978849a29a.jpg",
+                "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+              }
+            ]
+          },
+          {
+            "product_id": "68f210ded6e436b616c8e952",
+            "product_name": "Phone 17 Pro Max - 2 To",
+            "failed_count": 1,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/68d14a1ab72870679c95979a/products/68f210ded6e436b616c8e952/images/c11441a7-075c-4ad8-b2ad-84df92b17210.jpg",
+                "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+              }
+            ]
+          },
+          {
+            "product_id": "68f21e64911727cf9d84157f",
+            "product_name": "iPhone 17 Pro Max - 1 To",
+            "failed_count": 1,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/68d14a1ab72870679c95979a/products/68f21e64911727cf9d84157f/images/9661fc77-a665-4a21-9edb-4ce9e7bc74c5.jpg",
+                "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+              }
+            ]
+          },
+          {
+            "product_id": "68f23fdc911727cf9d8417a2",
+            "product_name": "iPhone 16 Pro",
+            "failed_count": 1,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/68d14a1ab72870679c95979a/products/68f23fdc911727cf9d8417a2/images/1f6734ce-d9a0-48a4-823d-26068d090be0.jpg",
+                "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+              }
+            ]
+          },
+          {
+            "product_id": "68f228ef911727cf9d8416f4",
+            "product_name": "iPhone 16",
+            "failed_count": 1,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/68d14a1ab72870679c95979a/products/68f228ef911727cf9d8416f4/images/d54d9787-6ebd-4dc6-81f3-02dd712f7e19.jpg",
+                "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+              }
+            ]
+          },
+          {
+            "product_id": "68f23f04911727cf9d841792",
+            "product_name": "iPhone 16 Pro",
+            "failed_count": 1,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/68d14a1ab72870679c95979a/products/68f23f04911727cf9d841792/images/e01121c8-0be7-4838-8755-67dbfd3b9724.jpg",
+                "error": "Erreur: The read operation timed out"
+              }
+            ]
+          },
+          {
+            "product_id": "68f899293360cee9b6ae7488",
+            "product_name": "iPhone 13 128 Go",
+            "failed_count": 1,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/68d14a1ab72870679c95979a/products/68f899293360cee9b6ae7488/images/f434cee9-e754-45bd-9ca4-65bb08803503.jpg",
+                "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+              }
+            ]
+          },
+          {
+            "product_id": "68f796b2fb64f54d78c69a02",
+            "product_name": "iPhone 11 Pro 64GB",
+            "failed_count": 1,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/68d14a1ab72870679c95979a/products/68f796b2fb64f54d78c69a02/images/4d91ed63-3afb-4adb-8d64-d2e1eaf691ca.webp",
+                "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "store_id": "68dfdcd038ad4e280e8bb5d5",
+        "store_name": "N/A",
+        "store_whatsapp": "+237690447606",
+        "failed_count": 10,
+        "products": [
+          {
+            "product_id": "68f8e9c53360cee9b6ae7793",
+            "product_name": "Kojic Skin lightening",
+            "failed_count": 1,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/68dfdcd038ad4e280e8bb5d5/products/68f8e9c53360cee9b6ae7793/images/e93e8517-293f-4ca3-92f3-6a5de6c33d8f.jpeg",
+                "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+              }
+            ]
+          },
+          {
+            "product_id": "68f9042c3360cee9b6ae78d1",
+            "product_name": "Gel de douche",
+            "failed_count": 1,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/68dfdcd038ad4e280e8bb5d5/products/68f9042c3360cee9b6ae78d1/images/fc94ea85-1787-4ac4-9b4b-fa6f82d44529.jpeg",
+                "error": "Erreur: The read operation timed out"
+              }
+            ]
+          },
+          {
+            "product_id": "691b12026a0538d67f434286",
+            "product_name": "La Beninoise Anti Quintaux 30ml",
+            "failed_count": 1,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/68dfdcd038ad4e280e8bb5d5/products/691b12026a0538d67f434286/images/4193db22-3846-4e39-878a-fe45a9af1eec.jpg",
+                "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+              }
+            ]
+          },
+          {
+            "product_id": "691b1a9f6a0538d67f4342a1",
+            "product_name": "SANTARDE Crème Extre Lightening",
+            "failed_count": 1,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/68dfdcd038ad4e280e8bb5d5/products/691b1a9f6a0538d67f4342a1/images/098c8abe-1c8b-4458-9bbe-c28c4e47b14c.jpg",
+                "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+              }
+            ]
+          },
+          {
+            "product_id": "691f01cb6a0538d67f4345ef",
+            "product_name": "Montre En Plaqué Or CASIO",
+            "failed_count": 1,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/68dfdcd038ad4e280e8bb5d5/products/691f01cb6a0538d67f4345ef/images/856da3a1-f4e8-4e2d-bd24-6b69bd382a2b.jpg",
+                "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+              }
+            ]
+          },
+          {
+            "product_id": "691f03136a0538d67f4345f8",
+            "product_name": "Dr Minow hip up oil serum 250ml",
+            "failed_count": 1,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/68dfdcd038ad4e280e8bb5d5/products/691f03136a0538d67f4345f8/images/c7dad3e6-fb76-43e1-9d3b-b6cbb5e9217c.jpg",
+                "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+              }
+            ]
+          },
+          {
+            "product_id": "691b2b796a0538d67f4342bc",
+            "product_name": "Crème Piment Doux",
+            "failed_count": 1,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/68dfdcd038ad4e280e8bb5d5/products/691b2b796a0538d67f4342bc/images/f8a54290-bda5-4fde-a7d3-e48418d8a982.jpg",
+                "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+              }
+            ]
+          },
+          {
+            "product_id": "691f03c96a0538d67f434601",
+            "product_name": "Montre Plaqué qor LONGINES",
+            "failed_count": 1,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/68dfdcd038ad4e280e8bb5d5/products/691f03c96a0538d67f434601/images/87247642-a0f9-490e-9283-350d32076ffc.jpg",
+                "error": "Erreur: The read operation timed out"
+              }
+            ]
+          },
+          {
+            "product_id": "691f04fe6a0538d67f43460a",
+            "product_name": "Montre En Acier Inoxydable CASIO",
+            "failed_count": 1,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/68dfdcd038ad4e280e8bb5d5/products/691f04fe6a0538d67f43460a/images/0d9cf5e4-5779-486f-b52a-3540c5749362.jpg",
+                "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+              }
+            ]
+          },
+          {
+            "product_id": "69203bfc8ad539e9289cbeeb",
+            "product_name": "Montre Ucces Way  en Acier Inoxydable",
+            "failed_count": 1,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/68dfdcd038ad4e280e8bb5d5/products/69203bfc8ad539e9289cbeeb/images/6e92bf2c-ef0c-42b8-8796-f8ba5188c8e5.jpeg",
+                "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "store_id": "6952a5e6cd500140af2d865d",
+        "store_name": "all original",
+        "store_whatsapp": "+237691483707",
+        "failed_count": 2,
+        "products": [
+          {
+            "product_id": "69538ccc471e178559aad7ec",
+            "product_name": "SAMSUNG CRYSTAL UHD 4k",
+            "failed_count": 1,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/6952a5e6cd500140af2d865d/products/69538ccc471e178559aad7ec/images/60ee873d-2e85-4a8c-baab-749cd1cb904a.jpeg",
+                "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+              }
+            ]
+          },
+          {
+            "product_id": "695bd85acd500140af2d8bf8",
+            "product_name": "IPAD 11th (generation)",
+            "failed_count": 1,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/6952a5e6cd500140af2d865d/products/695bd85acd500140af2d8bf8/images/c1ee3708-83c8-44ad-a339-08b49922f322.jpeg",
+                "error": "Erreur: The read operation timed out"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "store_id": "6920677049c745765f8d062c",
+        "store_name": "N/A",
+        "store_whatsapp": "+237695695652",
+        "failed_count": 4,
+        "products": [
+          {
+            "product_id": "693c1af34fa70759336c1891",
+            "product_name": "Moulinex",
+            "failed_count": 1,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/6920677049c745765f8d062c/products/693c1af34fa70759336c1891/images/a582e291-fd4e-4076-931d-65ccda8a07f2.jpeg",
+                "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+              }
+            ]
+          },
+          {
+            "product_id": "693c1f62d952c22c4d4bd71a",
+            "product_name": "Téléviseur",
+            "failed_count": 1,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/6920677049c745765f8d062c/products/693c1f62d952c22c4d4bd71a/images/177de2a2-37c2-42cc-a7b8-a4062ad58c0f.jpeg",
+                "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+              }
+            ]
+          },
+          {
+            "product_id": "693c2265d952c22c4d4bd753",
+            "product_name": "Congelateur",
+            "failed_count": 2,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/6920677049c745765f8d062c/products/693c2265d952c22c4d4bd753/images/1621f9fc-1365-4d08-bae1-9c446dea4884.jpeg",
+                "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/6920677049c745765f8d062c/products/693c2265d952c22c4d4bd753/images/64bb99c2-64a2-46a3-99a5-be84f62ba06a.jpeg",
+                "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "store_id": "698d8513c845344da5ceca60",
+        "store_name": "Marc",
+        "store_whatsapp": "+237695492539",
+        "failed_count": 6,
+        "products": [
+          {
+            "product_id": "698d9907c845344da5cecac1",
+            "product_name": "iPhone 12",
+            "failed_count": 1,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/7cb42f2a-2215-430b-aab4-d36dd8c83b48.jpeg",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          },
+          {
+            "product_id": "698d96dc6ee9f398fc557204",
+            "product_name": "iPhone 13",
+            "failed_count": 1,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/da989a42-a2ae-4309-8371-09d3b59261a1.jpeg",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          },
+          {
+            "product_id": "698d99826ee9f398fc55722f",
+            "product_name": "iPhone 12promax",
+            "failed_count": 1,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/1645089a-3a5f-4368-aa2b-4e5db142a1c0.jpeg",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          },
+          {
+            "product_id": "698d95c56ee9f398fc5571b4",
+            "product_name": "iPhone 13pro",
+            "failed_count": 1,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/17a9f471-e58c-4e2a-902b-7a394b7eb384.jpeg",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          },
+          {
+            "product_id": "698d9694c845344da5ceca94",
+            "product_name": "iPhone 13promax",
+            "failed_count": 1,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/0754b0e9-fc8b-4891-b7bd-ffc04a327150.jpeg",
+                "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+              }
+            ]
+          },
+          {
+            "product_id": "698d96426ee9f398fc5571d2",
+            "product_name": "iPhone 12pro",
+            "failed_count": 1,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/e8a3e8df-3c7c-4787-93a9-1c2ece12716a.jpeg",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "store_id": "698ee329e165cc88a82dc81c",
+        "store_name": "Fangem Kenedy Fontaine",
+        "store_whatsapp": "+237650804038",
+        "failed_count": 7,
+        "products": [
+          {
+            "product_id": "698f1da977089f5926e21a30",
+            "product_name": "Combinaison miroir-tiroir",
+            "failed_count": 2,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/4fa604ed-fbb9-4dcb-9506-abd9ad63e6d4.jpeg",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/f7fd24a7-b34a-4c9a-83c7-d41cad8fabf9.jpeg",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          },
+          {
+            "product_id": "698f02b7e165cc88a82dc881",
+            "product_name": "Combinaison miroir- tiroir",
+            "failed_count": 2,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/caa6ddd7-495e-4919-89e7-66dcb51afe3e.jpeg",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/3a2ab8c8-0d49-44fa-9122-a3b6e916b1f3.jpeg",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          },
+          {
+            "product_id": "698ef34677089f5926e219f5",
+            "product_name": "Infrarouge avec piles",
+            "failed_count": 1,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/80811962-fbbe-4666-b867-8069a043fc0b.jpeg",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          },
+          {
+            "product_id": "698f1b0ce165cc88a82dc898",
+            "product_name": "Mitigeur cuisine",
+            "failed_count": 1,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/b3b207f2-7355-4213-a8cc-b72d48ba05c3.jpeg",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          },
+          {
+            "product_id": "698f040577089f5926e21a11",
+            "product_name": "robinet pour  eau chaude et froide",
+            "failed_count": 1,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/f6f351c0-a9d4-4fe2-ae06-f7f8ecac42c0.jpeg",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "store_id": "6990780ff9cd0a57ae7ea0e4",
+        "store_name": "Brigitte",
+        "store_whatsapp": "+237677017456",
+        "failed_count": 34,
+        "products": [
+          {
+            "product_id": "699315beec306dc2d20939ca",
+            "product_name": "Spark 40",
+            "failed_count": 2,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/e3355b16-6648-4c5c-ab4c-4f6142ad3f86.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/671e0dc0-7100-4216-aaca-765ec9d00277.webp",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          },
+          {
+            "product_id": "69931a8d82ad98a7161d1aef",
+            "product_name": "Spark 40",
+            "failed_count": 2,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/5034716d-433a-472e-b028-e321a1b840e6.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/00f18bb6-20a9-4fe3-adec-b97bf0572757.webp",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          },
+          {
+            "product_id": "699329bc82ad98a7161d1c17",
+            "product_name": "Itel a 50c",
+            "failed_count": 3,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/e6aeeb1b-bc1a-4bbd-97c4-fcfc818a2fd3.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/13e9aa72-1866-4d16-b94a-4f5d6f4f52c9.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/56b31f17-a2e2-43f5-b9ee-10d907afa266.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          },
+          {
+            "product_id": "69931e51ec306dc2d2093a3b",
+            "product_name": "Pop 10",
+            "failed_count": 3,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/c2e1d697-3fab-4ecd-95d5-8ac1fcb98c79.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/6eb90474-2ae0-42df-af4c-d4354da56077.webp",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/87a0491d-21a4-45a2-8700-5c14d9e6d48b.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          },
+          {
+            "product_id": "6993271a82ad98a7161d1bea",
+            "product_name": "Itel city 100",
+            "failed_count": 3,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/3947bc0d-8114-4865-b16c-f6388d4a4c58.jfif",
+                "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/5b2dd765-08a3-4f59-aac6-47474d1598d2.jfif",
+                "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/deefe049-21fc-4e87-b840-236611fc063a.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          },
+          {
+            "product_id": "699320b5ec306dc2d2093a96",
+            "product_name": "Smart 10",
+            "failed_count": 3,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/efb4a879-c0db-4db2-b844-77679e2e285b.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/e1e0a32f-d6a9-437e-bf1d-95bc650b1f77.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/927cfd81-c616-448f-b71b-70d1410f19f9.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          },
+          {
+            "product_id": "699320fc82ad98a7161d1b86",
+            "product_name": "Smart 10",
+            "failed_count": 3,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/6309fc31-bab8-4fa2-80b7-d29dbcc5888e.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/46521f9b-30ab-404a-b70a-b19c5d031e9a.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/18dc67fd-3652-412e-a822-427c78fefad6.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          },
+          {
+            "product_id": "699322b782ad98a7161d1bcc",
+            "product_name": "Hot 60i",
+            "failed_count": 3,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/cceb783f-7713-4b9c-aee0-2d55d3e67916.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/d9e4f031-437d-463e-bac0-5a93225fd5cf.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/ad0c9aee-2bb5-43b9-b619-83f2f30282a6.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          },
+          {
+            "product_id": "69932929ec306dc2d2093b2e",
+            "product_name": "Itel a 50",
+            "failed_count": 3,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/1bb85c08-5cbf-4db2-a91c-6b440c86ade4.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/068f6da1-67cf-4d74-b681-6033f850da8e.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/aa171e60-c534-4b10-9eeb-fd9888f16029.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          },
+          {
+            "product_id": "6993205aec306dc2d2093a77",
+            "product_name": "Infinix smart 10",
+            "failed_count": 3,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/fe4b99bf-3095-4c54-920b-377dcb8ef5f4.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/0491d007-4e77-4cc0-82ae-08811153b209.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/36593b5e-8a6f-44bf-8eb1-fbdf78b2cd51.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          },
+          {
+            "product_id": "69931edcec306dc2d2093a5d",
+            "product_name": "Pop 10",
+            "failed_count": 3,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/1283c803-77dd-440d-b9a4-86834ba857ab.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/70caaa3e-5a84-4b21-b289-6cd6ce582f20.webp",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/7265e3e4-f524-4ba5-bf0e-ddb5dd50257b.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          },
+          {
+            "product_id": "69932247ec306dc2d2093ae2",
+            "product_name": "Hot 60i",
+            "failed_count": 3,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/6c475c24-698d-4afc-bdd6-0c6a4ae4d077.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/3941d0f4-e976-4046-b397-6d9678e51238.jfif",
+                "error": "Erreur: The read operation timed out"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/88d6708e-b366-45c0-be3b-b464b7d4ee73.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "store_id": "69907b2782ad98a7161d178d",
+        "store_name": "Happliance",
+        "store_whatsapp": "+23765845749",
+        "failed_count": 2,
+        "products": [
+          {
+            "product_id": "69907ff282ad98a7161d180e",
+            "product_name": "Enceinte sans fil Bluetooth à charge solaire extérieure Super Bass, caisson de basses portable, enceinte active, radio FM, prise en charge des fonctions TF/USB/TWS",
+            "failed_count": 1,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/e6f9b1cb-7953-40c7-b166-4533d29a7343.jpeg",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          },
+          {
+            "product_id": "69907dfdf9cd0a57ae7ea156",
+            "product_name": "enceinte portable multifonctionnelle, Haut parleur sans Fil",
+            "failed_count": 1,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/5e1078dd-90cf-459f-a7e3-9d14b8c7b0a7.jpeg",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "store_id": "69907b5682ad98a7161d179f",
+        "store_name": "Rodrigue",
+        "store_whatsapp": "+237699954309",
+        "failed_count": 7,
+        "products": [
+          {
+            "product_id": "699081b982ad98a7161d1838",
+            "product_name": "Samsung Galaxy S8",
+            "failed_count": 2,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/938b78ab-77e3-4d59-8533-a8ab26b11b15.jpeg",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/028962d8-24bd-4939-8623-b3fefa0cf4ca.jpeg",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          },
+          {
+            "product_id": "699335e7ec306dc2d2093c34",
+            "product_name": "Samsung S9",
+            "failed_count": 3,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/c127a5f6-d0dc-48ac-a89e-f1fd8bd89e2b.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/29986cc4-349d-4c5b-8035-59a57f9f0738.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/b8780377-1dac-4e8b-bb95-c72328ca0960.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          },
+          {
+            "product_id": "69933918ec306dc2d2093c52",
+            "product_name": "Samsung S10",
+            "failed_count": 2,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/965bd165-de88-428b-b3b3-fc4878a4eded.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/4fbba830-0ab9-40d3-9492-99fde5425580.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "store_id": "69457577d5b3b9b87b40a82f",
+        "store_name": "Germaine",
+        "store_whatsapp": "+237654482667",
+        "failed_count": 2,
+        "products": [
+          {
+            "product_id": "69809909b600c8f66cd87127",
+            "product_name": "Ensemble pour Garçon \"Terry\"",
+            "failed_count": 1,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/69457577d5b3b9b87b40a82f/products/69809909b600c8f66cd87127/images/2227ca8b-d212-42b6-8659-f7a88d50ccbd.jpeg",
+                "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+              }
+            ]
+          },
+          {
+            "product_id": "69831530b600c8f66cd8762f",
+            "product_name": "Salopette Super Hero",
+            "failed_count": 1,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/69457577d5b3b9b87b40a82f/products/69831530b600c8f66cd8762f/images/6e3a2829-2f4b-443b-9213-91028a017921.jpeg",
+                "error": "Erreur: The read operation timed out"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "store_id": "69667438cd500140af2d936d",
+        "store_name": "Anselme",
+        "store_whatsapp": "+237691858951",
+        "failed_count": 1,
+        "products": [
+          {
+            "product_id": "696790fd471e178559aae4e5",
+            "product_name": "Survêtement d'été pour homme, 2 pièces, haut décontracté, t-shirt cargo et short",
+            "failed_count": 1,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/69667438cd500140af2d936d/products/696790fd471e178559aae4e5/images/69506eb5-8ff9-4079-a73e-7bdd4e6be4e7.jpeg",
+                "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "store_id": "6966520bcd500140af2d91d0",
+        "store_name": "Flora",
+        "store_whatsapp": "+237693110696",
+        "failed_count": 1,
+        "products": [
+          {
+            "product_id": "69710191b600c8f66cd8512e",
+            "product_name": "Sac fourre-tout en cuir, sac à dos rétro",
+            "failed_count": 1,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/6966520bcd500140af2d91d0/products/69710191b600c8f66cd8512e/images/3235e799-5dd5-4703-9482-ca6e69d04169.webp",
+                "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "store_id": "699083e382ad98a7161d1853",
+        "store_name": "Happliance",
+        "store_whatsapp": "+237658457492",
+        "failed_count": 4,
+        "products": [
+          {
+            "product_id": "6990863bf9cd0a57ae7ea250",
+            "product_name": "bouilloire électrique GDBS YS-002.",
+            "failed_count": 1,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/40a92782-b9b4-474d-9f25-55d3c28d286c.jpeg",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          },
+          {
+            "product_id": "69908a4082ad98a7161d191d",
+            "product_name": "Enceinte Bluetooth",
+            "failed_count": 1,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/d7d623a8-0fa6-4f68-9cba-a363afd18da1.jpeg",
+                "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+              }
+            ]
+          },
+          {
+            "product_id": "6990870782ad98a7161d18ac",
+            "product_name": "Enceinte sans fil Bluetooth à charge solaire extérieure Super Bass, caisson de basses portable, enceinte active, radio FM, prise en charge des fonctions TF/USB/TWS",
+            "failed_count": 1,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/34fb1bfe-2c98-4c6c-9034-9905914b3a3b.jpeg",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          },
+          {
+            "product_id": "69908b11f9cd0a57ae7ea2c9",
+            "product_name": "enceinte mobile active Djack, modèle ND-528",
+            "failed_count": 1,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/0d6dd000-b5df-41a0-9458-53d6f423010f.jpeg",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "store_id": "697c7f34b600c8f66cd85b19",
+        "store_name": "royal phone store",
+        "store_whatsapp": "+237694688933",
+        "failed_count": 2,
+        "products": [
+          {
+            "product_id": "697cb7fbb600c8f66cd8627c",
+            "product_name": "Iphone 13 pro max",
+            "failed_count": 1,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/697c7f34b600c8f66cd85b19/products/697cb7fbb600c8f66cd8627c/images/2af71579-dbcc-40cb-b98d-988aa295e10d.jfif",
+                "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+              }
+            ]
+          },
+          {
+            "product_id": "697cb2fdb600c8f66cd86222",
+            "product_name": "Iphone 13",
+            "failed_count": 1,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/697c7f34b600c8f66cd85b19/products/697cb2fdb600c8f66cd86222/images/2a8c13f7-3e73-468b-b13f-66720d14d3e9.jfif",
+                "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "store_id": "6967866d471e178559aae4a8",
+        "store_name": "nkala",
+        "store_whatsapp": "+237676065636",
+        "failed_count": 1,
+        "products": [
+          {
+            "product_id": "697ca835b600c8f66cd85e2c",
+            "product_name": "écouteurs Bluetooth tour de cou (neckband)",
+            "failed_count": 1,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/store/6967866d471e178559aae4a8/products/697ca835b600c8f66cd85e2c/images/3e299052-ab4a-47d1-90c8-7df8228973f3.jpeg",
+                "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "store_id": "6994687fec306dc2d2093e20",
+        "store_name": "N/A",
+        "store_whatsapp": "N/A",
+        "failed_count": 86,
+        "products": [
+          {
+            "product_id": "69947408ec306dc2d2093e3b",
+            "product_name": "Samsung S8",
+            "failed_count": 3,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/cbd39c9f-8788-46ab-a614-79aa66a1e79d.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/e3a7d799-e8cf-40e4-ac5f-2e4b01bc38c7.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/92ad5dbc-2856-445f-b1d6-b321b3532ec5.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          },
+          {
+            "product_id": "6994754082ad98a7161d1eeb",
+            "product_name": "Samsung S9",
+            "failed_count": 3,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/f03f4356-0826-4950-84d9-65d3196a4ea6.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/6116d67e-2206-49cc-82da-4aadb824e777.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/a7944c05-0471-473f-b35c-f49ddf0b6d95.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          },
+          {
+            "product_id": "6994768582ad98a7161d1f09",
+            "product_name": "Samsung S10",
+            "failed_count": 3,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/74c26041-3e95-4da1-a49e-d0c42b8febd6.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/dba221e7-c632-4219-a486-b1e5121ff0b0.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/1c11ddde-68d3-4dcc-828d-68fe159939f6.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          },
+          {
+            "product_id": "699477c882ad98a7161d1f26",
+            "product_name": "Samsung S10+",
+            "failed_count": 3,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/1255821f-0f96-436b-b981-40d9cef21f49.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/c1694cab-3d19-4558-b955-e9b3b5a7fcdf.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/5335e2a9-5d71-47aa-9948-e69491d486f6.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          },
+          {
+            "product_id": "69947aeb82ad98a7161d1f44",
+            "product_name": "Samsung S10 5G",
+            "failed_count": 3,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/bcfb76bf-d14b-4668-b369-8544c3dd4148.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/7041bf41-b595-485a-a8d5-f01290283823.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/1219d857-e95d-4e13-bfd2-7a307f2eed66.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          },
+          {
+            "product_id": "69947cd482ad98a7161d1f62",
+            "product_name": "Samsung S20 5G",
+            "failed_count": 3,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/6524135f-3b08-4e3c-b7cb-e4cca738866e.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/6f7dd1e5-a2a9-40a6-8f7a-500bfb1cacd0.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/f84af441-f8e1-4fb8-9aee-0633e5f5054e.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          },
+          {
+            "product_id": "6994834782ad98a7161d1f84",
+            "product_name": "Samsung S20+ 5G",
+            "failed_count": 3,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/b66f0d37-7216-489f-b405-d813d43d850b.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/a945f1a5-b0ff-429f-9de7-af9f9b3648e8.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/07925f05-394f-4255-8b8a-14d02654eef8.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          },
+          {
+            "product_id": "699483e782ad98a7161d1fa2",
+            "product_name": "Samsung S20+ 5G",
+            "failed_count": 3,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/1f9e221c-c715-44b3-8faa-cbcb3fa2e40a.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/58ef9d88-2014-449b-a2aa-84c14ae04e1b.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/aee704ac-43c1-4f9b-8b31-5f4cfa3d3ee2.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          },
+          {
+            "product_id": "6994847d82ad98a7161d1fc1",
+            "product_name": "Samsung S20ultra",
+            "failed_count": 3,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/4b6e955b-07d0-4c73-b952-46f87603e14c.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/295cb437-4cef-42ff-9878-97f230e7cebb.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/0ab0cc66-9749-4244-8fdc-da4105d396bf.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          },
+          {
+            "product_id": "699484c3ec306dc2d2093ed9",
+            "product_name": "Samsung S20ultra",
+            "failed_count": 3,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/7b21ea24-ab95-4e7a-9ff2-75bdf561fefb.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/f74ee9c5-52ed-4b3b-9c38-c9ea0f0d6798.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/02b07014-6fb2-45fc-ae5c-02ca07a5f353.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          },
+          {
+            "product_id": "699489f9ec306dc2d2093efb",
+            "product_name": "Samsung S21 5G",
+            "failed_count": 3,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/49201c64-6d09-405c-9805-a53d61ccab19.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/fd755aa9-eb93-4431-ab42-30e90c0c502e.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/d57c2821-8187-4d37-ab55-2a4c113119ba.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          },
+          {
+            "product_id": "699585b3ec306dc2d2093f71",
+            "product_name": "Samsung S21+5G",
+            "failed_count": 2,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/c89c6f9a-bfad-437a-b8a3-1ca4a16b17fe.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/b98f05b9-ef89-4987-82ae-6cbd9238418a.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          },
+          {
+            "product_id": "6995860782ad98a7161d2076",
+            "product_name": "Samsung S21+5G",
+            "failed_count": 2,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/3758c45d-79d8-4c5d-afa6-8303e49f188e.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/a7812ae7-6555-498f-8456-fb9f92b33a4a.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          },
+          {
+            "product_id": "69958b37ec306dc2d2093f9e",
+            "product_name": "Samsung S21ultra5G",
+            "failed_count": 3,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/63233b84-1814-4d4d-8b0b-95317fdeb294.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/b37ab4c6-be4d-46ae-8502-336e15cd862e.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/cb04d59b-bb66-476c-8516-7f9e4635a472.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          },
+          {
+            "product_id": "69958c08ec306dc2d2093fbb",
+            "product_name": "Samsung S22 5G",
+            "failed_count": 3,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/d4f0292d-3c4d-4024-92e7-021557a7f505.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/92069924-7502-4646-90e5-aba5df77b54c.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/c543e34e-3b7a-4678-b11f-76d43e17b194.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          },
+          {
+            "product_id": "69958dd6ec306dc2d2093fd2",
+            "product_name": "Samsung S22ultra 5G",
+            "failed_count": 3,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/6e0944bb-121b-47a9-80f8-47632f52cb5e.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/8984c453-6574-4359-bc01-9dc1e0a9f4ba.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/4fb0b54b-3da5-41f7-9456-c261ce8a3cdb.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          },
+          {
+            "product_id": "69958f22ec306dc2d2093ff1",
+            "product_name": "Samsung A 40s",
+            "failed_count": 3,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/ea463937-670b-4a44-84a8-f8ea7a0cc111.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/4a26a7d4-a3f1-41b2-bb62-a447df6b9150.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/bdd4f457-2ec3-474a-9778-9d5b67ccbd7e.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          },
+          {
+            "product_id": "6995907e82ad98a7161d20d4",
+            "product_name": "Samsung C8",
+            "failed_count": 3,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/6dbded38-6935-47a0-9352-8ffa10f152a9.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/829f1ad8-2ee5-421f-956a-72854709699d.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/5c7c81a9-64c2-4968-8ccb-4f70c390bc13.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          },
+          {
+            "product_id": "69959469ec306dc2d209401f",
+            "product_name": "Samsung A8s",
+            "failed_count": 3,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/fab0cbd8-6b8a-4f1b-934a-99913f5589b9.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/3eee3a42-ddd8-48b0-948d-91bbe2c2d302.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/4e721342-103b-4622-89b3-28f5b067c168.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          },
+          {
+            "product_id": "69959513ec306dc2d209403b",
+            "product_name": "Samsung A60",
+            "failed_count": 3,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/fe9c91f4-0ae6-41dc-bdbf-84794d1d21f6.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/ea0af6be-37a3-49cc-95f1-12ce1cfc961a.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/a8d224e1-93f5-4d9d-9452-88351c2e767c.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          },
+          {
+            "product_id": "699595d382ad98a7161d2116",
+            "product_name": "Samsung A51",
+            "failed_count": 2,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/7a34b27b-60a1-4c94-b5e5-41b37aecd77c.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/16eb07f8-ce50-4966-ba04-2ee01dcf8d41.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          },
+          {
+            "product_id": "699596cb82ad98a7161d2132",
+            "product_name": "Samsung A71 5G",
+            "failed_count": 3,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/450b14b9-c86e-4f8f-899b-86bfefacda94.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/23ffff29-a85a-4c7d-bab2-dd28d6c78e44.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/072f2c10-6f29-4187-875d-55f40f641ea8.jfif",
+                "error": "Erreur: The read operation timed out"
+              }
+            ]
+          },
+          {
+            "product_id": "69959c4bec306dc2d2094083",
+            "product_name": "Samsung Flip 3",
+            "failed_count": 3,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/d9c2ecee-646a-472d-a6f7-a893cd36e858.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/56d949f8-fe1b-40a5-911b-62262f4a083c.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/958d3402-2bf7-4f71-9787-fb1d75d4938d.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          },
+          {
+            "product_id": "69959c8382ad98a7161d2160",
+            "product_name": "Samsung Flip 3",
+            "failed_count": 3,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/77fd27f3-a34f-4fb3-b065-9a49dca44f8a.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/34c297a9-e070-448f-b5c5-8efaa3b65d86.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/5931f4a2-afe9-4e2b-97ad-42d33e1cfad9.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          },
+          {
+            "product_id": "69959d0882ad98a7161d217d",
+            "product_name": "Samsung Flip 4",
+            "failed_count": 3,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/4788a234-4732-4ac3-8d8e-6a9041c53fc4.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/c2cd9530-2a1f-4a39-8770-c4a0afa9cb81.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/fade16e5-caa0-4573-8477-3c2a1f78ea76.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          },
+          {
+            "product_id": "69959d43ec306dc2d20940bf",
+            "product_name": "Samsung Flip 4",
+            "failed_count": 3,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/2a3f1fa4-c76f-4c6e-b214-974bd3f57622.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/110c63b7-a9c5-4c40-84ff-61d7189ffe53.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/11306681-f67c-478e-9ee8-545232f8c254.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          },
+          {
+            "product_id": "69959dee82ad98a7161d21a9",
+            "product_name": "Samsung Fold 2",
+            "failed_count": 2,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/76cb53a6-51c7-4d8e-a999-940cead0178e.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/c126bac9-a5f3-426b-adf3-ba68912d7b95.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          },
+          {
+            "product_id": "69959e99ec306dc2d20940eb",
+            "product_name": "Samsung Fold 3",
+            "failed_count": 3,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/f83cd56f-ef07-4970-a43c-84e02ae42ddb.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/f0e9c462-eca9-4b71-b17b-24a38c4a344a.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/887e6451-5249-4b25-81de-30ad3cf6c310.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          },
+          {
+            "product_id": "69959f1482ad98a7161d21da",
+            "product_name": "Samsung Fold 4",
+            "failed_count": 3,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/36af01e9-f318-4cec-a4c3-7615de115d36.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/bee74ccb-c8f1-412e-a103-b0d80453e2d0.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/0f6ca0de-c9db-4d19-af90-4124a06de7cf.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          },
+          {
+            "product_id": "69959faeec306dc2d2094120",
+            "product_name": "Samsung Fold 5",
+            "failed_count": 3,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/6d10908a-2b41-4677-bd6b-d96b8b40c992.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/bac11cdc-95c7-459c-b236-9b10b2f20b95.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/be1f7289-32d2-4000-847b-dc26a646ad8a.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "store_id": "6995b9a082ad98a7161d2221",
+        "store_name": "N/A",
+        "store_whatsapp": "N/A",
+        "failed_count": 43,
+        "products": [
+          {
+            "product_id": "6995bb5b82ad98a7161d224d",
+            "product_name": "Spark 40",
+            "failed_count": 3,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/179e3a6a-7dce-4c54-a0cf-b2be6df72ff6.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/92db5815-1b54-4662-bf65-ad18ffa7e04f.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/16b97fb0-0bf1-4f48-bcc4-8db1427727c6.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          },
+          {
+            "product_id": "6995bbad82ad98a7161d226b",
+            "product_name": "Spark 40",
+            "failed_count": 3,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/a0a7c716-962d-4b9b-8131-d4f54f60e99b.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/26768873-35fd-40d6-bfb1-3e0eab4e4c6b.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/cfd83b70-171d-4323-99b3-35a562f04714.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          },
+          {
+            "product_id": "6995c8fc82ad98a7161d2286",
+            "product_name": "Pop 10",
+            "failed_count": 2,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/8896dd2a-3cf0-468e-86f7-80a1bece04f8.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/d2218df7-4cb5-47b3-8525-9a71c442fe6d.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          },
+          {
+            "product_id": "6995c9e5ec306dc2d20941aa",
+            "product_name": "Pop 10",
+            "failed_count": 2,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/19e183f3-35df-4397-b4b3-e9ab7c3500b9.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/5d7ead04-19e4-4ae6-ab8f-03b024d1a0f6.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          },
+          {
+            "product_id": "6995cbbd82ad98a7161d22b4",
+            "product_name": "Infinix smart 10",
+            "failed_count": 3,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/12851ae8-dc86-4910-94b1-3a1063bd28c8.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/c627944f-5390-4cda-b719-5ecd5c835ae8.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/bd526915-90da-42e8-bd8d-16a11c4ba967.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          },
+          {
+            "product_id": "6995cc16ec306dc2d20941d6",
+            "product_name": "Infinix smart 10",
+            "failed_count": 3,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/2e9df5de-4d7f-42c0-97d3-93123d4e3c20.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/9016f2f1-eca5-478c-a9c8-97b5b864eb8b.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/14c8229f-c84e-451c-832a-89e5785f1cdb.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          },
+          {
+            "product_id": "6995cc8282ad98a7161d22e0",
+            "product_name": "Infinix smart 10",
+            "failed_count": 3,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/5216f61d-2452-48b8-a3fc-c8ea11c999b1.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/90e00d98-9122-43c5-82c7-4b8ab4135a64.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/493b65f4-c3de-4ec4-9b5b-e3ab32d87a90.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          },
+          {
+            "product_id": "6995cdbfec306dc2d2094208",
+            "product_name": "Infinix Hot 60i",
+            "failed_count": 3,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/f44fa528-a083-4a2e-ad5e-4e17eb2751ae.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/0ca207ee-8705-4b9b-b4ec-999f47aa6632.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/239001f5-95bb-4b66-9c98-292589c96275.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          },
+          {
+            "product_id": "6995ce0282ad98a7161d230d",
+            "product_name": "Infinix Hot 60i",
+            "failed_count": 3,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/ae6d1d97-9aec-4233-9777-5bc3c3936a93.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/65a85e9e-3d62-4a5c-b355-b0ba9aaa66d1.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/ad802424-7a84-4edc-8709-eb31ad41bd34.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          },
+          {
+            "product_id": "6995d0ad82ad98a7161d232b",
+            "product_name": "Infinix Note 50",
+            "failed_count": 3,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/0de6bc34-1c3a-4279-aaff-ca845f9170c2.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/6b229fea-898c-4041-891e-a72ffc58d831.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/3e630883-3a1d-422b-8ac3-8d080447d8b0.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          },
+          {
+            "product_id": "6995db8382ad98a7161d234a",
+            "product_name": "Infinix Note 50 pro",
+            "failed_count": 3,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/33f70538-f53d-4f87-9be1-794a38a42eac.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/fb0fafb3-3011-4528-9c24-65eeffbfc54a.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/ea2d6ccb-0ef6-4f8f-ae5a-3ff209d98e1c.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          },
+          {
+            "product_id": "6995e068ec306dc2d2094256",
+            "product_name": "Itel city 100",
+            "failed_count": 3,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/d5114ff6-4213-43a5-8935-77ef2cee740b.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/6d5ca1a9-20d4-421a-9409-0d6446da71c7.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/f5c7d8a4-0885-466c-80eb-41f26ceae45a.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          },
+          {
+            "product_id": "6995e0f6ec306dc2d2094274",
+            "product_name": "Itel A 100c",
+            "failed_count": 3,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/3fee14c3-abba-488d-97e8-c4457da297f8.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/d2c780fa-22ef-46c9-a0da-2ad0cc31f8f9.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/f321a15a-61a4-4a91-97a0-be1f03511377.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          },
+          {
+            "product_id": "6995e16782ad98a7161d2385",
+            "product_name": "Itel A 50",
+            "failed_count": 3,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/0fb8ac7f-397f-4522-ab00-283a9a717701.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/c481a94f-7995-4e05-b32f-b348aec35cba.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/7725a34c-5594-492d-a7a8-b9874da38379.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          },
+          {
+            "product_id": "6995e1e0ec306dc2d20942a0",
+            "product_name": "Itel A50c",
+            "failed_count": 3,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/4e81fddb-7da0-4036-8838-9cc2ddeb5bb9.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/b0af049f-bc51-4d9d-b533-2f7b33e19ea3.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search-pr/products/images/4ac4e44d-c0dc-4a5b-83dc-7331f79c6292.jfif",
+                "error": "Erreur HTTP 404: Not Found"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "store_id": "698ee42ae165cc88a82dc82d",
+        "store_name": "american shop",
+        "store_whatsapp": "+237654848590",
+        "failed_count": 17,
+        "products": [
+          {
+            "product_id": "69982dd944189fa91ef4558a",
+            "product_name": "Pantalon de jogging \"Stacked\" à rayures incurvées et fermetures éclair",
+            "failed_count": 1,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/f2579eaf-cbba-454b-8749-1ab9434b1e01.jpeg",
+                "error": "Erreur HTTP 403: Forbidden"
+              }
+            ]
+          },
+          {
+            "product_id": "699839b5f4ac82a612715031",
+            "product_name": "Pantalon en jean noir à motifs monogrammés et incrustations de strass.",
+            "failed_count": 1,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/3bb74d75-0e31-42a5-8098-e6e093329238.jpeg",
+                "error": "Erreur HTTP 403: Forbidden"
+              }
+            ]
+          },
+          {
+            "product_id": "699840d9f4ac82a6127150d6",
+            "product_name": "Sacoches bandoulière de style \"Saddle\" à monogramme.",
+            "failed_count": 1,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/6f04a839-a9b7-4b19-8498-ab5e0d493a22.jpeg",
+                "error": "Erreur HTTP 403: Forbidden"
+              }
+            ]
+          },
+          {
+            "product_id": "699852d6f4ac82a612715157",
+            "product_name": "Sacoche bandoulière rectangulaire à clous pyramidaux.",
+            "failed_count": 1,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/d0af2fd2-2646-47f7-8df6-16e6092a951c.jpeg",
+                "error": "Erreur HTTP 403: Forbidden"
+              }
+            ]
+          },
+          {
+            "product_id": "69985dd544189fa91ef45819",
+            "product_name": "Mini-sacs sacoches rigides en tissu écossais à détails métalliques",
+            "failed_count": 1,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/f1b42be5-4863-4d63-8e51-eab246e61207.jpeg",
+                "error": "Erreur HTTP 403: Forbidden"
+              }
+            ]
+          },
+          {
+            "product_id": "69985e2a44189fa91ef45839",
+            "product_name": "Sacoche bandoulière Sunman à texture matelassée géométrique",
+            "failed_count": 1,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/0a53ec40-625d-4444-9a4c-9e60011f6e82.jpeg",
+                "error": "Erreur HTTP 403: Forbidden"
+              }
+            ]
+          },
+          {
+            "product_id": "69985e9a44189fa91ef45858",
+            "product_name": "T-shirts Amiri à col rond et logo brodé.",
+            "failed_count": 1,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/6b8fb9cc-e363-48d5-bd77-a0071d4cbeff.jpeg",
+                "error": "Erreur HTTP 403: Forbidden"
+              }
+            ]
+          },
+          {
+            "product_id": "69985f0544189fa91ef45875",
+            "product_name": "T-shirts à manches courtes de la marque Alo.",
+            "failed_count": 1,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/853a97bc-3a3d-4667-8120-e776af8fc7c5.jpeg",
+                "error": "Erreur HTTP 403: Forbidden"
+              }
+            ]
+          },
+          {
+            "product_id": "69985f56f4ac82a6127151d9",
+            "product_name": "Pantalon de jogging en molleton délavé à trois bandes.",
+            "failed_count": 1,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/df7f1cc7-2428-4494-981e-f08bde5531cf.jpeg",
+                "error": "Erreur HTTP 403: Forbidden"
+              }
+            ]
+          },
+          {
+            "product_id": "69985fa844189fa91ef458a2",
+            "product_name": "Bombardier en fausse fourrure noire à col classique.",
+            "failed_count": 1,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/274db1c0-1bd6-4e5f-a189-4f5a747d2a20.jpeg",
+                "error": "Erreur HTTP 403: Forbidden"
+              }
+            ]
+          },
+          {
+            "product_id": "699860adf4ac82a612715205",
+            "product_name": "Baskets New Balance",
+            "failed_count": 1,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/7fa51e0c-2dcf-48eb-8b22-fe8caf58fa4d.jpeg",
+                "error": "Erreur HTTP 403: Forbidden"
+              }
+            ]
+          },
+          {
+            "product_id": "6998610cf4ac82a612715224",
+            "product_name": "Baskets Nike Air Max bicolores à semelle compensée.",
+            "failed_count": 1,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/e3227c29-2277-4536-ba56-b8dd2406ef96.jpeg",
+                "error": "Erreur HTTP 403: Forbidden"
+              }
+            ]
+          },
+          {
+            "product_id": "6998632ef4ac82a61271528c",
+            "product_name": "Baskets Adidas Campus 00s",
+            "failed_count": 1,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/6c6f5bda-c2bd-457c-b84b-5d4d4c2ce841.jpeg",
+                "error": "Erreur HTTP 403: Forbidden"
+              }
+            ]
+          },
+          {
+            "product_id": "69986a8744189fa91ef45916",
+            "product_name": "Ensemble composé d'un t-shirt rouge vif, d'un pantalon cintré noir et d'un foulard coloré.",
+            "failed_count": 1,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/baee7cdd-fc55-4656-9aee-5e6b20070f0a.jpeg",
+                "error": "Erreur HTTP 403: Forbidden"
+              }
+            ]
+          },
+          {
+            "product_id": "699870df44189fa91ef45935",
+            "product_name": "aillot de football rétro du Cameroun \"Le Continent\"",
+            "failed_count": 2,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/7bd76e5a-4290-41bc-88e7-0c1902f25583.jpeg",
+                "error": "Erreur HTTP 403: Forbidden"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/c58bedf5-ffd5-4b4b-a106-9b2f0a19cbc1.jpeg",
+                "error": "Erreur HTTP 403: Forbidden"
+              }
+            ]
+          },
+          {
+            "product_id": "699871e0f4ac82a6127152c8",
+            "product_name": "Chaussures de ville à bout renforcé de strass.",
+            "failed_count": 1,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/0963d2ae-8629-473f-80e3-2facc8edcc12.jpeg",
+                "error": "Erreur HTTP 403: Forbidden"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "store_id": "69983139f4ac82a612714f6f",
+        "store_name": "high-tech",
+        "store_whatsapp": "+237677205942",
+        "failed_count": 18,
+        "products": [
+          {
+            "product_id": "6998329044189fa91ef45660",
+            "product_name": "ordinateur",
+            "failed_count": 3,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/85afdb10-832d-478a-aaea-4a038dbf40cb.jpeg",
+                "error": "Erreur URL: _ssl.c:1059: The handshake operation timed out"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/1855b67a-67f2-4e4f-93cf-9e6f9719f280.jpeg",
+                "error": "Erreur HTTP 403: Forbidden"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/c46cbe6f-6af4-4295-b1b2-a709a9f01d70.jpeg",
+                "error": "Erreur HTTP 403: Forbidden"
+              }
+            ]
+          },
+          {
+            "product_id": "69983331f4ac82a612714fa7",
+            "product_name": "ordinateur",
+            "failed_count": 3,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/dab01b29-4c62-4621-8e2d-81c1ae87284f.jpeg",
+                "error": "Erreur HTTP 403: Forbidden"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/e40b7b0f-3eb2-4031-bc49-72f5d4c18a6a.jpeg",
+                "error": "Erreur HTTP 403: Forbidden"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/3519eee5-2422-4acc-94c5-ebbdc23ca265.jpeg",
+                "error": "Erreur HTTP 403: Forbidden"
+              }
+            ]
+          },
+          {
+            "product_id": "6998343d44189fa91ef4568f",
+            "product_name": "ordinateur",
+            "failed_count": 3,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/1c4ff02a-a81c-42f1-b502-27667042338a.jpeg",
+                "error": "Erreur HTTP 403: Forbidden"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/46c77f35-c4b7-47a0-8bf1-73021ea3b327.jpeg",
+                "error": "Erreur HTTP 403: Forbidden"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/70c11d1e-279e-43c6-88a1-823ff0bdaa49.jpeg",
+                "error": "Erreur HTTP 403: Forbidden"
+              }
+            ]
+          },
+          {
+            "product_id": "699846a044189fa91ef457d0",
+            "product_name": "ordinateur",
+            "failed_count": 3,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/9a2ce1aa-68e7-4f3f-b9bc-2a53c99e80ba.jpeg",
+                "error": "Erreur HTTP 403: Forbidden"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/59a08af1-44dd-4956-b2e3-e8b91ad362be.jpeg",
+                "error": "Erreur HTTP 403: Forbidden"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/1cf16a3d-21c5-4485-a0c3-742ff6bea32a.jpeg",
+                "error": "Erreur HTTP 403: Forbidden"
+              }
+            ]
+          },
+          {
+            "product_id": "6998622cf4ac82a61271523a",
+            "product_name": "ordinateur",
+            "failed_count": 3,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/e611fcca-f2b5-4aaa-8c95-a2fc8cfc566e.jpeg",
+                "error": "Erreur HTTP 403: Forbidden"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/e48dc47b-fbe6-439a-98a4-33793bd3262d.jpeg",
+                "error": "Erreur HTTP 403: Forbidden"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/13bbd977-8e83-4c67-a014-7bdaf24869ca.jpeg",
+                "error": "Erreur HTTP 403: Forbidden"
+              }
+            ]
+          },
+          {
+            "product_id": "699862edf4ac82a61271526a",
+            "product_name": "ordinateur",
+            "failed_count": 3,
+            "images": [
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/2ffc9cd2-a7e1-416f-a332-dca621149099.jpeg",
+                "error": "Erreur HTTP 403: Forbidden"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/ed0b0808-88fa-45b5-9d7a-fa5eb2dc6403.jpeg",
+                "error": "Erreur HTTP 403: Forbidden"
+              },
+              {
+                "image_url": "https://cdn.wivroo.com/wivroo-search/products/images/f197449d-4129-46dc-b343-af8c20427bc6.jpeg",
+                "error": "Erreur HTTP 403: Forbidden"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "user_logos": {
+    "summary": {
+      "total_users": 70,
+      "users_with_logo": 0,
+      "users_without_logo": 70,
+      "logos_accessible": 0,
+      "logos_inaccessible": 0
+    },
+    "errors": []
+  }
+}
